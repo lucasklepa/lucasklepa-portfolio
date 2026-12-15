@@ -99,6 +99,7 @@ function renderRoute() {
 function closeProject() {
   history.replaceState(null, "", location.pathname + location.search);
   renderRoute();
+  document.title = "Lucas Klepa — Creative Direction / Product Design";
 }
 document.querySelector("#close-project").addEventListener("click", closeProject);
 dialog.addEventListener("cancel", event => { event.preventDefault(); closeProject(); });
