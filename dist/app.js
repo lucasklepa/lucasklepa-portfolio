@@ -1,0 +1,115 @@
+const projects = [
+  {
+    slug: "der-klassiker", title: "Der Klassiker", cover: "der-klassiker.jpeg",
+    category: "Motion / Film",
+    description: "An advertising film for the 2023 German football derby between Borussia Dortmund and Bayern Munich, created for the Bundesliga.",
+    credits: "Video editing / Motion — Lucas Klepa\nCreative direction — Gabriel Mesquita\nArt direction — Felipe Martins\nAgency — M&C Saatchi Sport & Entertainment\nClient — Bundesliga / DFL",
+    gallery: ["der-klassiker-detail-1.jpeg", "der-klassiker-detail-2.jpeg"]
+  },
+  {
+    slug: "stop-racism", title: "Stop Racism", cover: "stop-racism.jpeg",
+    category: "Motion / Film",
+    description: "An awareness film for the Bundesliga addressing the experience of racism among people living in Germany.",
+    credits: "Video editing / Motion — Lucas Klepa\nCreative direction — Gabriel Mesquita\nArt direction — Felipe Martins\nAgency — M&C Saatchi Sport & Entertainment\nClient — Bundesliga / DFL",
+    gallery: ["stop-racism-detail-1.jpeg", "stop-racism-detail-2.jpeg"]
+  },
+  {
+    slug: "berlin-string-bash", title: "Berlin String Bash", cover: "berlin-string-bash.jpeg",
+    category: "Web / UI & UX",
+    description: "A website for the German music festival, which held its first edition in summer 2024.",
+    credits: "UI / UX design — Lucas Klepa\nArt direction — Mauro Montezuma",
+    gallery: ["berlin-string-bash-detail-1.jpg"]
+  },
+  {
+    slug: "next-level-medical", title: "Next Level Medical", cover: "next-level-medical.jpeg",
+    category: "Product / UI & UX",
+    description: "A learning experience platform for physicians, offering on-demand courses focused on plastic surgery and cosmetic procedures.",
+    credits: "UI / UX design — Lucas Klepa\nArt direction — Bruno Diza\nProduct design — Gustavo Melles\nAgencies — Upper ADucation / Alta Performance Web",
+    gallery: ["next-level-medical-detail-1.png", "next-level-medical-detail-2.png"]
+  },
+  {
+    slug: "comunidade-led", title: "Comunidade LED", cover: "comunidade-led.jpeg",
+    category: "Product / UI & UX",
+    description: "A learning platform with social features that brings together participants in Movimento LED and makes educational initiatives easier to explore.",
+    credits: "UI / UX design — Lucas Klepa and Gabriel Abussafi\nProduct design — Gustavo Melles\nAgencies — Upper ADucation / Alta Performance Web",
+    gallery: ["comunidade-led-detail-1.jpg", "comunidade-led-detail-2.jpg"]
+  },
+  {
+    slug: "sunrise-staking-nft-trees", title: "Sunrise Staking NFT Trees", cover: "sunrise-staking-nft-trees.jpeg",
+    category: "Digital / Visual Design",
+    description: "A Web3 concept in which staking rewards support virtual trees that grow into a forest. Lucas created tree designs at different growth stages and developed the surrounding environment with generative AI.",
+    credits: "Tree design / Environment — Lucas Klepa\n2023 Grizzlython — Best UI",
+    gallery: ["sunrise-staking-nft-trees-detail-1.jpeg", "sunrise-staking-nft-trees-detail-2.jpeg"]
+  },
+  {
+    slug: "event-posters", title: "Event Posters", cover: "event-posters.jpg",
+    category: "Art Direction / Print",
+    description: "A collection of music event posters exploring the visual energy of live performance.",
+    credits: "Art direction / Poster design — Lucas Klepa",
+    gallery: ["event-posters-detail-1.jpeg", "event-posters-detail-2.jpeg"]
+  },
+  {
+    slug: "social-media", title: "Social Media", cover: "social-media.jpg",
+    category: "Visual Design",
+    description: "A compilation of social media designs made for different clients.",
+    credits: "Visual design — Lucas Klepa",
+    gallery: ["social-media-detail-1.png", "social-media-detail-2.png"]
+  }
+];
+
+const grid = document.querySelector("#projects");
+const dialog = document.querySelector("#project-dialog");
+const content = document.querySelector("#project-content");
+let activeIndex = -1;
+let lastCard = null;
+
+for (const [index, project] of projects.entries()) {
+  const card = document.createElement("a");
+  card.className = "project-card";
+  card.href = "#project/" + project.slug;
+  card.innerHTML = `<div class="cover"><img src="assets/${project.cover}" alt="" ${index > 1 ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
+    <div class="card-caption"><h2 class="card-title">${project.title}</h2><span class="card-category">${project.category}</span></div>`;
+  card.addEventListener("click", () => { lastCard = card; });
+  grid.append(card);
+}
+
+function renderRoute() {
+  const slug = location.hash.startsWith("#project/") ? location.hash.slice(9) : "";
+  const index = projects.findIndex(project => project.slug === slug);
+  if (index < 0) {
+    if (dialog.open) dialog.close();
+    activeIndex = -1;
+    document.body.style.overflow = "";
+    if (lastCard) { lastCard.focus({ preventScroll: true }); lastCard = null; }
+    return;
+  }
+  const project = projects[index];
+  activeIndex = index;
+  content.innerHTML = `
+    <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.category}</span></div>
+    <img class="detail-image" src="assets/${project.cover}" alt="${project.title} project cover">
+    <div class="detail-copy"><p>${project.description}</p><p class="credits">${project.credits}</p></div>
+    ${project.gallery.map((file, i) => `<img class="detail-image" src="assets/${file}" alt="${project.title} project image ${i + 1}" loading="lazy">`).join("")}`;
+  if (!dialog.open) dialog.showModal();
+  document.body.style.overflow = "hidden";
+  dialog.scrollTop = 0;
+  document.title = project.title + " — Lucas Klepa";
+}
+
+function closeProject() {
+  history.replaceState(null, "", location.pathname + location.search);
+  renderRoute();
+}
+document.querySelector("#close-project").addEventListener("click", closeProject);
+dialog.addEventListener("cancel", event => { event.preventDefault(); closeProject(); });
+document.querySelector("#previous-project").addEventListener("click", () => {
+  location.hash = "project/" + projects[(activeIndex - 1 + projects.length) % projects.length].slug;
+});
+document.querySelector("#next-project").addEventListener("click", () => {
+  location.hash = "project/" + projects[(activeIndex + 1) % projects.length].slug;
+});
+window.addEventListener("hashchange", () => {
+  renderRoute();
+  if (activeIndex < 0) document.title = "Lucas Klepa — Creative Direction / Product Design";
+});
+renderRoute();

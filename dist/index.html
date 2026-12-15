@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="Selected creative direction and product design projects by Lucas Klepa.">
+  <title>Lucas Klepa — Creative Direction / Product Design</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <a class="wordmark" href="#top">Lucas Klepa</a>
+      <span class="discipline">Creative Direction // Product Design</span>
+    </header>
+    <main id="top">
+      <div class="section-heading">
+        <h1>Featured projects</h1>
+        <span class="count">01 — 08</span>
+      </div>
+      <div id="projects" class="project-grid"></div>
+    </main>
+    <footer class="footer">
+      <span>Lucas Klepa</span>
+      <a href="mailto:klepalucas@gmail.com">klepalucas@gmail.com</a>
+      <a href="#top">Back to top</a>
+    </footer>
+  </div>
+  <dialog id="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-inner">
+      <div class="dialog-bar">
+        <button id="close-project" type="button">Close project</button>
+      </div>
+      <div id="project-content"></div>
+      <div class="dialog-nav">
+        <button id="previous-project" type="button">Previous project</button>
+        <button id="next-project" type="button">Next project</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
