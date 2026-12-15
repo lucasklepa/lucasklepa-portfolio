@@ -114,10 +114,3 @@ window.addEventListener("hashchange", () => {
   if (activeIndex < 0) document.title = "Lucas Klepa — Creative Direction / Product Design";
 });
 renderRoute();
-
-const signature = document.querySelector(".signature");
-if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
-  signature.classList.add("intro");
-  signature.addEventListener("animationend", () => signature.classList.remove("intro"), { once: true });
-  document.querySelector(".wordmark").addEventListener("pointerenter", () => signature.classList.remove("intro"), { once: true });
-}
