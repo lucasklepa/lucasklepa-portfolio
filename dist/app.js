@@ -7,13 +7,6 @@ const featuredProjects = [
     gallery: ["der-klassiker-detail-1.jpeg", "der-klassiker-detail-2.jpeg"]
   },
   {
-    slug: "stop-racism", title: "Stop Racism", cover: "stop-racism.jpeg",
-    category: "Motion / Film",
-    description: "An awareness film for the Bundesliga addressing the experience of racism among people living in Germany.",
-    credits: "Video editing / Motion — Lucas Klepa\nCreative direction — Gabriel Mesquita\nArt direction — Felipe Martins\nAgency — M&C Saatchi Sport & Entertainment\nClient — Bundesliga / DFL",
-    gallery: ["stop-racism-detail-1.jpeg", "stop-racism-detail-2.jpeg"]
-  },
-  {
     slug: "next-level-medical", title: "Next Level Medical", cover: "next-level-medical.jpeg",
     category: "Product / UI & UX",
     description: "A learning experience platform for physicians, offering on-demand courses focused on plastic surgery and cosmetic procedures.",
