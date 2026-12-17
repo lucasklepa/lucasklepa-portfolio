@@ -113,3 +113,20 @@ dialog::backdrop { background: #171717; }
     }
   }
 }
+.case-section {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 32px;
+  padding: clamp(26px, 4vw, 60px) 0;
+}
+.detail-copy + .case-section { border-top: 1px solid #c9c9c5; }
+.case-section h3 { margin: 0; font-size: clamp(22px, 2.3vw, 34px); letter-spacing: -.055em; font-weight: 600; }
+.case-section p { margin: 0; font-size: clamp(16px, 1.35vw, 20px); line-height: 1.55; letter-spacing: -.025em; max-width: 68ch; }
+.case-section a { text-decoration: underline; text-underline-offset: .18em; }
+.case-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.case-pair figure { margin: 0; }
+.case-pair img { display: block; width: 100%; aspect-ratio: 1; }
+.case-pair figcaption, .case-section small { display: block; margin-top: 12px; font-size: 14px; color: #62625f; }
+@media (max-width: 700px) {
+  .case-section, .case-pair { grid-template-columns: 1fr; gap: 16px; }
+}
