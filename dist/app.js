@@ -14,13 +14,6 @@ const featuredProjects = [
     gallery: ["stop-racism-detail-1.jpeg", "stop-racism-detail-2.jpeg"]
   },
   {
-    slug: "berlin-string-bash", title: "Berlin String Bash", cover: "berlin-string-bash.jpeg",
-    category: "Web / UI & UX",
-    description: "A website for the German music festival, which held its first edition in summer 2024.",
-    credits: "UI / UX design — Lucas Klepa\nArt direction — Mauro Montezuma",
-    gallery: ["berlin-string-bash-detail-1.jpg"]
-  },
-  {
     slug: "next-level-medical", title: "Next Level Medical", cover: "next-level-medical.jpeg",
     category: "Product / UI & UX",
     description: "A learning experience platform for physicians, offering on-demand courses focused on plastic surgery and cosmetic procedures.",
