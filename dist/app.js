@@ -63,7 +63,7 @@ const content = document.querySelector("#project-content");
 let activeIndex = -1;
 let lastCard = null;
 
-for (const [index, project] of projects.entries()) {
+for (const [index, project] of projects.slice(0, 4).entries()) {
   const card = document.createElement("a");
   card.className = "project-card";
   card.href = "#project/" + project.slug;
@@ -114,3 +114,5 @@ window.addEventListener("hashchange", () => {
   if (activeIndex < 0) document.title = "Lucas Klepa — Creative Direction / Product Design";
 });
 renderRoute();
+
+
