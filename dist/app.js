@@ -92,8 +92,8 @@ const featuredProjects = [
     story: `
       <div class="case-lead">
         <h3>Your plug-ins on stage, without a laptop</h3>
-          <div><p>WizeCore is a standalone pedal for guitar, bass, keys, vocals and more. It lets you play live with the same plug-ins you use in the studio.</p>
-          <p>Most pedals I tried made sharing sounds a hassle. I wanted musicians to swap presets and download new sounds directly to the pedal.</p></div>
+          <div><p>Most multi-effects pedals lock musicians into the manufacturer’s ecosystem. If the pedal can’t run the plug-ins used on a record, musicians either have to bring a laptop on stage or recreate the sound with different effects. Getting it to sound exactly like the record is rarely that simple.</p>
+          <p>WizeCore runs third-party plug-ins directly on a standalone pedal. That means musicians can use the same tools live and in the studio, whether they play guitar, bass, keys or sing.</p></div>
       </div>
       <dl class="team">
         <div><dt>Creative Director / Product Designer</dt><dd>Lucas Klepa</dd></div>
@@ -105,7 +105,8 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>The WizeMice identity</h3>
-          <div><p>On stage, you need to spot an effect at a glance. That’s where I started with the WizeMice identity. The same colors and symbols became familiar cues across the pedal, desktop plug-in and website.</p></div>
+          <div><p>On a dark stage, can you spot the delay before you read its name? That question shaped the way I paired colors and icons for each family of effects.</p>
+          <p>I carried that visual language through the desktop software and website so musicians would recognize WizeMice even without the logo.</p></div>
         </div>
         <div class="pair identity">
           <div class="brand-board">
@@ -139,8 +140,8 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>What musicians needed</h3>
-          <div><p>The musicians I interviewed wanted to use their favorite third-party plug-ins, but most pedals wouldn’t let them.</p>
-          <p>Some pedals lacked the inputs and outputs players needed. Others made it hard to sync presets or adjust effects mid-song.</p></div>
+          <div><p>I interviewed musicians and tested pedals to find out what else got in the way. Some setups needed more inputs and outputs. Even when the hardware worked, musicians struggled to organize presets and keep them in sync with the desktop software.</p>
+          <p>Live editing was a particular headache. A few extra steps to change a setting might be fine at a desk. Mid-song, every tap counts.</p></div>
         </div>
         <div class="pair research">
           <figure><img src="assets/wm-early.webp" srcset="assets/wm-early-sm.webp 720w, assets/wm-early.webp 1137w" sizes="auto, 91vw" width="1137" height="1068" loading="lazy" alt="First prototype with two knobs and a dark display in a clear enclosure"><figcaption>Early WizeCore prototype</figcaption></figure>
@@ -150,8 +151,8 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>Everything within reach</h3>
-          <div><p>The hardest part was fitting desktop editing tools onto a small touchscreen without cutting features or burying them in menus.</p>
-          <p>I built navigation around the signal chain. Musicians could edit an effect without losing their place. Keeping the same steps on desktop and pedal meant they only had to learn them once.</p></div>
+          <div><p>The challenge was to keep the full set of desktop tools on a small touchscreen. Shrinking the controls made them hard to tap, and adding more menus made it easy to lose your place.</p>
+          <p>I built navigation around the signal chain so players could edit one effect without losing sight of the others. I kept the same terms and order of actions in WizeHost, our desktop plug-in. Learn it at home and you already know your way around the pedal.</p></div>
         </div>
         <div class="screens">
           <img class="pedal" src="assets/wm-pedal.webp" srcset="assets/wm-pedal-sm.webp 720w, assets/wm-pedal.webp 1424w" sizes="auto, 91vw" width="1424" height="1092" loading="lazy" alt="WizeCore pedal with the signal chain and effect editor open">
@@ -170,8 +171,8 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread desktop">
           <h3>From studio to stage</h3>
-          <div><p>We released the software behind WizeCore as WizeHost, a free desktop plug-in. Musicians can record with it and share presets without owning the pedal.</p>
-          <p>We got feedback from real sessions before launch, and players could bring those same presets to WizeCore.</p></div>
+          <div><p>We released the software behind WizeCore as WizeHost, a free desktop plug-in. Anyone could use it to record music and share presets, even if they never planned to buy a pedal.</p>
+          <p>We got feedback from real recording sessions while the pedal was still in development. And because both products use the same presets, a sound shared by one musician in WizeHost can go straight onto another’s pedal.</p></div>
         </div>
         <div class="studio">
           <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
@@ -187,9 +188,10 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Finding an audience</h3>
-          <div><p>I shared early work on Reddit to hear from musicians before the campaign. Our launch film was WizeMice’s first YouTube video.</p>
-          <p>I also designed the waitlist site and the pitch deck that helped attract investors.</p></div>
+          <h3>Finding an audience before launch</h3>
+          <div><p>Long before the campaign, I shared the WizeCore blueprint on Reddit, where musicians were already comparing pedals and plug-ins. I wanted to hear how the pedal would fit into their own rigs.</p>
+          <p>Our launch film gave people a chance to hear the pedal in action. It was the first video on the WizeMice YouTube channel and drew over 150,000 views in its first week.</p>
+          <p>The site gave musicians two ways to get involved. They could join the WizeCore waitlist or download WizeHost and start building sounds right away. For investors, I turned the same studio-to-stage problem into a pitch deck that helped us attract backing.</p></div>
         </div>
         <div class="pair campaign">
           <figure><img src="assets/wm-blueprint.webp" srcset="assets/wm-blueprint-sm.webp 720w, assets/wm-blueprint.webp 894w" sizes="auto, 91vw" decoding="async" width="894" height="1192" loading="lazy" alt="Blueprint illustration of the pedal and its specifications"></figure>
