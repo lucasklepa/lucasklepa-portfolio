@@ -176,7 +176,7 @@ dialog::backdrop { background: #171717; }
 .case-study .tour-title { margin: var(--space) 0 32px; }
 @media (max-width: 1080px) {
   .identity { grid-template-columns: 1fr; }
-  .identity > img:first-child { max-width: 680px; margin: auto; }
+
 }
 @media (max-width: 800px) {
   .team { grid-template-columns: 1fr; gap: 14px; }
@@ -287,4 +287,55 @@ dialog::backdrop { background: #171717; }
   .led-team div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
   .led-team dd { text-align: right; flex-shrink: 1; margin: 0; }
   .led > .detail-image { aspect-ratio: auto; }
+}
+
+@font-face { font-family: Barlow; font-weight: 200; font-display: swap; src: url("assets/brand/barlow-200.ttf") format("truetype"); }
+@font-face { font-family: Barlow; font-weight: 400; font-display: swap; src: url("assets/brand/barlow-400.ttf") format("truetype"); }
+@font-face { font-family: Barlow; font-weight: 700; font-display: swap; src: url("assets/brand/barlow-700.ttf") format("truetype"); }
+.case-study .identity {
+  --spectrum: linear-gradient(90deg,#fa494c,#ffe38e 32.692%,#5ed5ef 66.827%,#7ee8cc);
+  --inset: clamp(24px,3vw,48px);
+  background: #121212;
+  align-items: stretch;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.brand-board, .identity .icon-board {
+  display: flex; flex-direction: column; justify-content: space-evenly;
+  padding: var(--inset); width: 100%; margin: 0;
+  font: 500 1rem/1.3 Barlow,sans-serif;
+}
+.brand-board { container-type: inline-size; gap: 30px; border-right: 1px solid #424242; }
+.brand-board .brand-logo { width: 74%; aspect-ratio: 674/105; margin: 4% auto; }
+.brand-palette { background: #f4f4f4 url('assets/brand/Rectangle337.svg') center/100% 100% no-repeat; color: #121212; padding: 5%; font: 400 clamp(12px,2.7cqw,17px)/1.2 Barlow,sans-serif; }
+.brand-colors { display: grid; grid-template-columns: repeat(4,1fr); gap: 2.8cqw 1.4cqw; }
+.brand-colors span { display: flex; align-items: center; gap: 1.2cqw; position: relative; }
+.brand-colors img { width: 4.1cqw; aspect-ratio: 1; }
+.brand-gradient { background: var(--spectrum); height: 5cqw; margin: 4cqw 0 3cqw; }
+.brand-colors .stop-arrow { position: absolute; bottom: 50%; left: 2cqw; width: auto; height: 7.5cqw; aspect-ratio: auto; }
+.brand-colors span:first-child .stop-arrow { left: 1cqw; }
+.brand-type { display: flex; align-items: center; justify-content: space-between; gap: 5%; padding: 2% 0; }
+.brand-type strong { background: var(--spectrum); color: #121212; padding: .08em .25em .14em; border-radius: .1em; font: 700 10cqw/1 Barlow,sans-serif; }
+.brand-type div { display: grid; grid-template-columns: auto auto; gap: 1.5cqw 4cqw; font-size: 4cqw; }
+.brand-type b { font-weight: 700; }
+.brand-type span:nth-child(2) { font-weight: 400; }
+.brand-type span:last-child { font-weight: 200; }
+.identity .icon-board { justify-content: center; }
+.identity .fx-icons li img { width: clamp(52px,4.7vw,72px); }
+@media(max-width: 1080px) {
+  .case-study .identity { grid-template-columns: 1fr; }
+  .brand-board, .identity .icon-board { max-width: 690px; margin: auto; }
+  .brand-board { border-right: none; border-bottom: 1px solid #424242; }
+}
+@media(max-width: 560px) {
+  .case-study .identity { --inset: 18px; }
+  .brand-board { gap: 20px; }
+  .brand-colors { grid-template-columns: 1fr 1fr; gap: 10px 5%; }
+  .brand-colors img { width: 16px; }
+  .brand-colors span { gap: 7px; }
+  .brand-stops { grid-template-columns: repeat(4,1fr); gap: 0; font-size: clamp(10px,3.3cqw,13px); }
+  .brand-stops span { display: block; }
+  .brand-stops img, .brand-stops .stop-arrow { display: none; }
+  .brand-type div { font-size: max(12px,4cqw); }
+  .identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 4px; }
+  .identity .fx-icons li img { width: 46px; }
 }

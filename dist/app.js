@@ -108,7 +108,21 @@ const featuredProjects = [
           <div><p>On stage, you need to spot an effect at a glance. That’s where I started with the WizeMice identity. The same colors and symbols became familiar cues across the pedal, desktop plug-in and website.</p></div>
         </div>
         <div class="pair identity">
-          <img src="assets/wm-guide.webp" srcset="assets/wm-guide-sm.webp 720w, assets/wm-guide.webp 1168w" sizes="auto, 91vw" decoding="async" width="1168" height="949" loading="lazy" alt="WizeMice logo, color palette, gradients and Barlow typography">
+          <div class="brand-board">
+            <img class="brand-logo" src="assets/brand/WmHorizontalColor.svg" width="674" height="105" loading="lazy" alt="WizeMice">
+            <div class="brand-palette" aria-label="WizeMice color palette">
+              <div class="brand-colors">
+                ${["AB7BFF","F96FE9","31D0F3","20E9B5","FAD461","F57A3E","FA494C","121212","1B1B1B","4D4D4D","DFDFDF","F4F4F4"].map((hex,i) =>
+                  `<span><img src="assets/brand/Ellipse${i+6}.svg" loading="lazy" alt="">#${hex}</span>`).join("")}
+              </div>
+              <div class="brand-gradient"></div>
+              <div class="brand-colors brand-stops">
+                ${["FA494C","FFE38E","31D0F3","20E9B5"].map((hex,i) =>
+                  `<span><img class="stop-arrow" src="assets/brand/Vector${183+i}.svg" loading="lazy" alt=""><img src="assets/brand/Ellipse${i+2}.svg" loading="lazy" alt="">#${hex}</span>`).join("")}
+              </div>
+            </div>
+            <div class="brand-type"><strong>Barlow</strong><div><b>Bold</b><span>Regular</span><span>Medium</span><span>ExtraLight</span></div></div>
+          </div>
           <div class="icon-board">
             <h4 id="wm-icon-title">WizeMice icons</h4>
             <ul class="fx-icons" aria-labelledby="wm-icon-title">
