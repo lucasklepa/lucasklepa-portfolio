@@ -229,9 +229,9 @@ dialog::backdrop { background: #171717; }
   padding: var(--gutter); background: var(--panel); gap: var(--gutter);
   display: grid; align-items: center; grid-template-columns: minmax(0,4fr) minmax(0,7fr);
 }
-.screens .pedal { grid-row: span 2; }
-.screens figure img, .host-views > img { box-shadow: 0 10px 24px #12121a1a; }
-.screens figure, .host-views { min-width: 0; }
+.core-views [role=group] { flex-wrap: wrap; }
+.host-views > img { box-shadow: 0 10px 24px #12121a1a; }
+.host-views { min-width: 0; }
 .host-views [role=group] { gap: 20px; }
 .host-views button { font-size: 15px; }
 .case-study .campaign > img:last-child { background: var(--panel); }
@@ -338,4 +338,9 @@ dialog::backdrop { background: #171717; }
   .brand-type div { font-size: max(12px,4cqw); }
   .identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 4px; }
   .identity .fx-icons li img { width: 46px; }
+}
+
+@media (max-width: 560px) {
+  .core-views [role=group] { gap: 0 8px; justify-content: space-between; margin-bottom: 10px; }
+  .core-views button { font-size: clamp(11px,3.35vw,14px); min-height: 44px; }
 }

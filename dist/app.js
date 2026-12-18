@@ -155,8 +155,16 @@ const featuredProjects = [
         </div>
         <div class="screens">
           <img class="pedal" src="assets/wm-pedal.webp" srcset="assets/wm-pedal-sm.webp 720w, assets/wm-pedal.webp 1424w" sizes="auto, 91vw" width="1424" height="1092" loading="lazy" alt="WizeCore pedal with the signal chain and effect editor open">
-          <figure><img src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"></figure>
-          <figure><img src="assets/wm-chain.webp" srcset="assets/wm-chain-sm.webp 720w, assets/wm-chain.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects"></figure>
+          <div class="host-views core-views">
+            <div role="group" aria-label="WizeCore touchscreen views">
+              <button type="button" aria-pressed="true" aria-controls="core-presets">Presets</button>
+              <button type="button" aria-pressed="false" aria-controls="core-library">Sound library</button>
+              <button type="button" aria-pressed="false" aria-controls="core-chain">Signal chain</button>
+            </div>
+            <img id="core-presets" src="assets/wm-presets.png" width="1280" height="400" loading="lazy" decoding="async" alt="WizeCore preset browser with Amber Crunch selected">
+            <img id="core-library" hidden src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models">
+            <img id="core-chain" hidden src="assets/wm-chain.webp" srcset="assets/wm-chain-sm.webp 720w, assets/wm-chain.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects">
+          </div>
         </div>
       </section>
       <section class="chapter">
@@ -282,7 +290,7 @@ content.addEventListener("click", event => {
   }
   const button = event.target.closest(".host-views button");
   if (!button) return;
-  for (const option of content.querySelectorAll(".host-views button")) {
+  for (const option of button.closest(".host-views").querySelectorAll("button")) {
     option.setAttribute("aria-pressed", String(option === button));
     document.getElementById(option.getAttribute("aria-controls")).hidden = option !== button;
   }
