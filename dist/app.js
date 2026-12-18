@@ -127,7 +127,7 @@ const featuredProjects = [
           </figcaption>
         </figure>
         <div class="tour"><h3 class="tour-title">The WizeHost and WizeCore websites</h3>
-        <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls muted playsinline loop preload="auto" poster="assets/wm-tour.jpg" data-src="assets/wm-tour-v2.mp4" data-mobile="assets/wm-tour-mobile-v2.mp4"></video>
+        <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls muted playsinline loop preload="auto" poster="assets/wm-tour.jpg?v=3" data-src="assets/wm-tour-v2.mp4?v=3" data-mobile="assets/wm-tour-mobile-v2.mp4?v=3"></video>
         <nav class="case-links" aria-label="Explore WizeMice">
           <a href="https://wizemice.com/wizecore/" target="_blank" rel="noopener">Visit WizeCore</a>
           <a href="https://wizemice.com/wizehost/" target="_blank" rel="noopener">Visit WizeHost</a>
