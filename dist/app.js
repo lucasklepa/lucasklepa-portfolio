@@ -50,7 +50,7 @@ const featuredProjects = [
             </ul>
             <figure class="tone-icons">
               <div>${Array.from({ length: 7 }, (_, i) => `<img width="56" height="56" loading="lazy" alt="" src="assets/tone-${i}.webp">`).join("")}</div>
-              <figcaption>These icons belong to Tone3000, a third-party service.</figcaption>
+              <figcaption>These icons come from Tone3000, a third-party library of community-made amp captures.</figcaption>
             </figure>
           </div>
         </div>
@@ -58,7 +58,7 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>Research and development</h3>
-          <div><p>I tested multi-effects pedals and documented more than ten interviews with musicians. The biggest frustration was that players couldn’t install the third-party plug-ins they already relied on. Some pedals also lacked the inputs and outputs their setups required.</p>
+          <div><p>I interviewed musicians and tested multi-effects pedals to understand where players ran into trouble. The biggest frustration was that players couldn’t install the third-party plug-ins they already relied on. Some pedals also lacked the inputs and outputs their setups required.</p>
           <p>Even when the hardware fit, the workflow could get in the way. Players struggled to organize presets and move them between the pedal and its desktop companion. On stage, finding the right setting in a menu took time they didn’t have.</p></div>
         </div>
         <div class="pair research">
@@ -69,8 +69,9 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>Everything within reach</h3>
-          <div><p>On a desktop, you can keep a plug-in browser, a signal chain and an editor open at once. On a pedal, fitting all three onto one screen would make every control harder to touch.</p>
-          <p>I wanted players to keep the controls they knew from desktop software without having to learn a new set of menus. When you’re choosing a sound, the browser gets the full screen. Once you’ve chosen, you can see how the signal travels through each effect. Tap one to edit its settings while the rest of the chain stays in view.</p></div>
+          <div><p>The hardest part of designing WizeCore was keeping the full desktop toolset within reach on a small touchscreen. Shrinking the desktop layout made the controls too small to tap. Burying them in menus made it easy to lose your place in the chain.</p>
+          <p>I made the signal chain the starting point for navigation. Tap an empty slot to browse sounds full screen. Choose a sound and you’re back in the chain, with the new effect in place. Tap the effect to edit it without losing sight of the signal path.</p>
+          <p>The layout changes with the task, but the icons, terminology and order of actions stay familiar across WizeCore and WizeHost. Players can move from a mouse to a touchscreen without relearning how to build a sound.</p></div>
         </div>
         <div class="screens">
           <figure><img src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"><figcaption>Choosing an amp and cabinet</figcaption></figure>
@@ -80,9 +81,8 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread desktop">
           <div><h3>One sound, from studio to stage</h3>
-          <p>WizeHost brings the software inside WizeCore to the desktop as a free audio plug-in. Musicians can build an effects chain, record with it and share their presets without owning the pedal.</p>
-          <p>I designed the two interfaces around a shared preset library. A sound you shape in a recording session, or discover through another player, should be ready to use on stage when WizeCore ships.</p>
-          <p>Releasing WizeHost first gave us feedback from musicians using it in their own sessions while we were still developing the hardware.</p></div>
+          <p>WizeHost is a free desktop plug-in for building, recording and sharing sounds. You can use it on its own, without a pedal.</p>
+          <p>I built the WizeMice experience around presets that travel between musicians and devices. A sound you record at home or discover in the community will be ready to take on stage with WizeCore.</p></div>
           <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
         </div>
         <div class="host-views">
@@ -111,11 +111,19 @@ const featuredProjects = [
           <div><dt>WizeHost downloads, Oct–Dec 2026</dt><dd>10,000+</dd></div>
         </dl>
         <figure class="launch-film">
-          <video class="detail-image" width="1280" height="720" aria-label="WizeCore product film" controls playsinline preload="none" poster="assets/wm-launch.jpg" src="assets/wm-launch.mp4"></video>
-          <figcaption>WizeCore product film <a href="https://www.youtube.com/watch?v=hrKP9CslvL0" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+          <div class="film-player">
+            <button type="button" class="film-poster" aria-label="Play WizeCore product film on YouTube">
+              <img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/hrKP9CslvL0/maxresdefault.jpg" alt="">
+              <svg aria-hidden="true" viewBox="0 0 68 48"><rect width="68" height="48" rx="11" fill="#f00"/><path d="M27 14v20l18-10Z" fill="white"/></svg>
+            </button>
+          </div>
+          <figcaption>WizeCore product film
+            <button type="button" class="film-switch">Use alternate player</button>
+            <a href="https://www.youtube.com/watch?v=hrKP9CslvL0" target="_blank" rel="noopener">Watch on YouTube</a>
+          </figcaption>
         </figure>
         <h3 class="tour-title">The WizeHost and WizeCore websites</h3>
-        <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls autoplay muted playsinline loop preload="none" poster="assets/wm-tour.jpg" data-src="assets/wm-tour.mp4" data-mobile="assets/wm-tour-mobile.mp4"></video>
+        <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls muted playsinline loop preload="auto" poster="assets/wm-tour.jpg" data-src="assets/wm-tour-v2.mp4" data-mobile="assets/wm-tour-mobile-v2.mp4"></video>
         <nav class="case-links" aria-label="Explore WizeMice">
           <a href="https://wizemice.com/wizecore/" target="_blank" rel="noopener">Visit WizeCore</a>
           <a href="https://wizemice.com/wizehost/" target="_blank" rel="noopener">Visit WizeHost</a>
@@ -147,6 +155,43 @@ for (const [index, project] of projects.entries()) {
 }
 
 content.addEventListener("click", event => {
+  const filmButton = event.target.closest(".film-poster, .film-switch");
+  if (filmButton) {
+    const player = content.querySelector(".film-player");
+    const toggle = content.querySelector(".film-switch");
+    const youtube = filmButton.matches(".film-poster") || player.querySelector("video");
+    releaseFilm();
+    player.innerHTML = youtube
+      ? `<iframe class="detail-image" title="WizeCore product film on YouTube"
+          src="https://www.youtube-nocookie.com/embed/hrKP9CslvL0?autoplay=1&amp;playsinline=1"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+      : `<video class="detail-image" controls playsinline aria-label="WizeCore product film" poster="assets/wm-launch.jpg"></video>`;
+    if (!youtube) {
+      const film = player.querySelector("video");
+      const controller = new AbortController();
+      let url;
+      releaseFilm = () => {
+        controller.abort();
+        film.pause();
+        if (url) URL.revokeObjectURL(url);
+        releaseFilm = () => {};
+      };
+      fetch("assets/wm-launch.mp4", { signal: controller.signal })
+        .then(response => {
+          if (!response.ok) throw new Error("Film request failed");
+          return response.blob();
+        })
+        .then(blob => {
+          if (!controller.signal.aborted) film.src = url = URL.createObjectURL(blob);
+        })
+        .catch(() => { if (!controller.signal.aborted) film.src = "assets/wm-launch.mp4"; })
+        .then(() => { if (!controller.signal.aborted) film.play().catch(() => {}); });
+    }
+    toggle.textContent = youtube ? "Use alternate player" : "Use YouTube player";
+    player.firstElementChild.focus({ preventScroll: true });
+    return;
+  }
   const button = event.target.closest(".host-views button");
   if (!button) return;
   for (const option of content.querySelectorAll(".host-views button")) {
@@ -155,36 +200,63 @@ content.addEventListener("click", event => {
   }
 });
 
-const videoObservers = [];
+let releaseFilm = () => {};
+const videoCleanups = [];
 function watchAutoplayVideo(video) {
-  video.muted = true;
+  const request = new AbortController();
+  let objectUrl;
+  let loading = false;
   let inView = false;
   let resume = true;
-  function update(visible) {
+  video.muted = true;
+
+  async function update(visible) {
     if (visible === inView) return;
     inView = visible;
     if (!visible) {
-      resume = !video.paused;
-      video.autoplay = false;
+      if (!loading) resume = !video.paused;
       video.pause();
       return;
     }
+    if (loading) return;
     if (!video.hasAttribute("src")) {
-      video.src = matchMedia("(max-width: 800px)").matches ? video.dataset.mobile : video.dataset.src;
+      loading = true;
+      const file = matchMedia("(max-width: 800px)").matches ? video.dataset.mobile : video.dataset.src;
+      // Serve short loops from memory so seeking works even without HTTP range support.
+      try {
+        const response = await fetch(file, { signal: request.signal });
+        if (!response.ok) throw new Error("Video request failed");
+        const blob = await response.blob();
+        if (request.signal.aborted) return;
+        objectUrl = URL.createObjectURL(blob);
+        video.src = objectUrl;
+      } catch {
+        if (request.signal.aborted) return;
+        video.src = file;
+      }
+      loading = false;
     }
-    if (resume) video.play().catch(() => { /* Native controls remain available. */ });
+    if (inView && resume) video.play().catch(() => { /* Keep native controls available. */ });
   }
-  if (!("IntersectionObserver" in window)) return update(true);
-  const videoObserver = new IntersectionObserver(([entry]) => {
+
+  const observer = new IntersectionObserver(([entry]) => {
     update(entry.intersectionRatio >= 0.25);
   }, { root: dialog, threshold: 0.25 });
-  videoObserver.observe(video);
-  videoObservers.push(videoObserver);
+  observer.observe(video);
+  videoCleanups.push(() => {
+    observer.disconnect();
+    request.abort();
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+    if (objectUrl) URL.revokeObjectURL(objectUrl);
+  });
 }
 
 function renderRoute() {
-  videoObservers.splice(0).forEach(observer => observer.disconnect());
-  content.querySelectorAll("video").forEach(video => video.pause());
+  releaseFilm();
+  videoCleanups.splice(0).forEach(cleanup => cleanup());
+  content.querySelector("iframe")?.remove();
   const slug = location.hash.startsWith("#project/") ? location.hash.slice(9) : "";
   const index = projects.findIndex(project => project.slug === slug);
   if (index < 0) {
@@ -200,10 +272,12 @@ function renderRoute() {
   content.innerHTML = `
     <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.category}</span></div>
     ${project.slug === "wizecore"
-      ? `<video class="detail-image" width="1280" height="720" aria-label="WizeCore pedal in action" controls autoplay muted playsinline loop preload="none" poster="assets/${project.cover}" data-src="assets/wm-hero.mp4" data-mobile="assets/wm-hero-mobile.mp4"></video>`
+      ? `<video class="detail-image" width="1280" height="720" aria-label="WizeCore pedal in action" controls muted playsinline loop preload="auto" poster="assets/${project.cover}" data-src="assets/wm-hero-v2.mp4" data-mobile="assets/wm-hero-mobile-v2.mp4"></video>`
       : `<img class="detail-image" fetchpriority="high" src="assets/${project.cover}" alt="${project.title} project cover">`}
     ${project.story ?? `<div class="detail-copy"><p>${project.description}</p><p class="credits">${project.credits}</p></div>
     ${project.gallery.map((file, i) => `<img class="detail-image" src="assets/${file}" alt="${project.title} project image ${i + 1}" loading="lazy">`).join("")}`}`;
+  const poster = content.querySelector(".film-poster img");
+  poster?.addEventListener("error", () => { poster.src = "assets/wm-launch.jpg"; }, { once: true });
   if (!dialog.open) dialog.showModal();
   document.body.style.overflow = "hidden";
   dialog.scrollTop = 0;

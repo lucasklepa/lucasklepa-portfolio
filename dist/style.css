@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Sono:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@500&family=Sono:wght@400;500;600;700&display=swap");
 :root {
   color-scheme: light;
   font-family: "Sono", monospace;
@@ -170,9 +170,10 @@ dialog::backdrop { background: #171717; }
 .fx-icons li img { width: clamp(44px,4.6vw,72px); margin: 0 auto 8px; }
 .tone-icons > div { display: flex; justify-content: center; gap: 4%; padding-top: 20px; margin-top: 22px; border-top: 1px solid #444; }
 .tone-icons div img { width: min(9%,36px); min-width: 0; }
-.wizecore .tone-icons figcaption { color: #ccc; text-align: center; line-height: 1.45; }
+.wizecore .tone-icons figcaption { font: 500 1rem "Barlow", sans-serif; color: #ccc; text-align: center; line-height: 1.45; }
 .campaign { grid-template-columns: 1fr 1.38fr; margin-bottom: calc(var(--space)*.6); }
 .campaign > img:last-child { background: #e6e6e3; object-fit: contain; padding: 6%; aspect-ratio: 1.035; }
+.launch-film iframe { aspect-ratio: 16 / 9; border: 0; background: #000; }
 .launch-film figcaption { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .launch-film a { color: #171717; text-decoration: underline; text-underline-offset: 4px; }
 .wizecore .tour-title { margin: var(--space) 0 32px; }
@@ -191,3 +192,8 @@ dialog::backdrop { background: #171717; }
   .team dt { font-size: 13px; text-wrap: balance; }
   .team dd { font-size: 16px; }
 }
+.film-poster { display: block; position: relative; width: 100%; padding: 0; border: 0; background: black; aspect-ratio: 16/9; }
+.film-poster svg { position: absolute; width: clamp(52px, 8%, 80px); top: 50%; left: 50%; transform: translate(-50%,-50%); }
+.film-switch { border: 0; background: none; padding: 0; color: #171717; text-decoration: underline; text-underline-offset: 4px; margin-left: auto; }
+.film-player video { aspect-ratio: 16/9; }
+@media (max-width: 640px) { .film-switch { margin-left: 0; } }
