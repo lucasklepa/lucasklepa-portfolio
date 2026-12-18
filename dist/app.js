@@ -74,17 +74,20 @@ const featuredProjects = [
           <p>The layout changes with the task, but the icons, terminology and order of actions stay familiar across WizeCore and WizeHost. Players can move from a mouse to a touchscreen without relearning how to build a sound.</p></div>
         </div>
         <div class="screens">
+          <img class="pedal" src="assets/wm-pedal.webp" srcset="assets/wm-pedal-sm.webp 720w, assets/wm-pedal.webp 1424w" sizes="auto, 91vw" width="1424" height="1092" loading="lazy" alt="WizeCore pedal with the signal chain and effect editor open">
           <figure><img src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"><figcaption>Choosing an amp and cabinet</figcaption></figure>
           <figure><img src="assets/wm-chain.webp" srcset="assets/wm-chain-sm.webp 720w, assets/wm-chain.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects"><figcaption>Tracing two signal paths from input to output</figcaption></figure>
         </div>
       </section>
       <section class="chapter">
         <div class="spread desktop">
-          <div><h3>One sound, from studio to stage</h3>
+          <h3>One sound, from studio to stage</h3>
+          <div>
           <p>WizeHost is a free desktop plug-in for building, recording and sharing sounds. You can use it on its own, without a pedal.</p>
           <p>I built the WizeMice experience around presets that travel between musicians and devices. A sound you record at home or discover in the community will be ready to take on stage with WizeCore.</p></div>
-          <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
         </div>
+        <div class="studio">
+          <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
         <div class="host-views">
           <div role="group" aria-label="WizeHost desktop views">
             <button type="button" aria-pressed="true" aria-controls="host-eq">Signal chain</button>
@@ -92,6 +95,7 @@ const featuredProjects = [
           </div>
           <img id="host-eq" src="assets/wm-eq.webp" srcset="assets/wm-eq-sm.webp 720w, assets/wm-eq.webp 1500w" sizes="auto, 91vw" decoding="async" width="1500" height="750" loading="lazy" alt="WizeHost signal chain with an equalizer open below it">
           <img id="host-library" hidden src="assets/wm-library.webp" srcset="assets/wm-library-sm.webp 720w, assets/wm-library.webp 1500w" sizes="auto, 91vw" decoding="async" width="1500" height="750" loading="lazy" alt="WizeHost library of amp and cabinet captures beside saved presets">
+        </div>
         </div>
       </section>
       <section class="chapter">
@@ -117,17 +121,17 @@ const featuredProjects = [
               <svg aria-hidden="true" viewBox="0 0 68 48"><rect width="68" height="48" rx="11" fill="#f00"/><path d="M27 14v20l18-10Z" fill="white"/></svg>
             </button>
           </div>
-          <figcaption>WizeCore product film
+          <figcaption><span>WizeCore product film</span>
             <button type="button" class="film-switch">Use alternate player</button>
             <a href="https://www.youtube.com/watch?v=hrKP9CslvL0" target="_blank" rel="noopener">Watch on YouTube</a>
           </figcaption>
         </figure>
-        <h3 class="tour-title">The WizeHost and WizeCore websites</h3>
+        <div class="tour"><h3 class="tour-title">The WizeHost and WizeCore websites</h3>
         <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls muted playsinline loop preload="auto" poster="assets/wm-tour.jpg" data-src="assets/wm-tour-v2.mp4" data-mobile="assets/wm-tour-mobile-v2.mp4"></video>
         <nav class="case-links" aria-label="Explore WizeMice">
           <a href="https://wizemice.com/wizecore/" target="_blank" rel="noopener">Visit WizeCore</a>
           <a href="https://wizemice.com/wizehost/" target="_blank" rel="noopener">Visit WizeHost</a>
-        </nav>
+        </nav></div>
       </section>`
   }
 ];
@@ -253,7 +257,44 @@ function watchAutoplayVideo(video) {
   });
 }
 
+const bar = dialog.querySelector(".dialog-bar");
+const chapterMenu = document.createElement("nav");
+chapterMenu.className = "chapter-menu";
+chapterMenu.setAttribute("aria-label", "WizeCore sections");
+const sectionNames = ["Overview", "Identity", "R&D", "Interface", "WizeHost", "Launch"];
+const jumps = sectionNames.map((name, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = name;
+  button.onclick = () => {
+    const target = index ? content.querySelectorAll(".chapter")[index - 1] : content;
+    dialog.scrollTo({top: index ? dialog.scrollTop + target.getBoundingClientRect().top - bar.offsetHeight : 0,
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+  };
+  chapterMenu.append(button);
+  return button;
+});
+const sectionPicker = document.createElement("select");
+sectionPicker.setAttribute("aria-label", "Jump to section");
+sectionNames.forEach(name => sectionPicker.add(new Option(name)));
+sectionPicker.onchange = () => jumps[sectionPicker.selectedIndex].click();
+chapterMenu.append(sectionPicker);
+
+function highlightChapter() {
+  if (!chapterMenu.isConnected) return;
+  const active = [...content.querySelectorAll(".chapter")].filter(section =>
+    section.getBoundingClientRect().top <= bar.offsetHeight + 20).length;
+  if (jumps[active].hasAttribute("aria-current") && sectionPicker.selectedIndex === active) return;
+  sectionPicker.selectedIndex = active;
+  jumps.forEach((button, index) => {
+    if (index === active) button.setAttribute("aria-current", "location");
+    else button.removeAttribute("aria-current");
+  });
+}
+dialog.addEventListener("scroll", highlightChapter, { passive: true });
+
 function renderRoute() {
+  chapterMenu.remove();
   releaseFilm();
   videoCleanups.splice(0).forEach(cleanup => cleanup());
   content.querySelector("iframe")?.remove();
@@ -280,7 +321,12 @@ function renderRoute() {
   poster?.addEventListener("error", () => { poster.src = "assets/wm-launch.jpg"; }, { once: true });
   if (!dialog.open) dialog.showModal();
   document.body.style.overflow = "hidden";
+  if (project.slug === "wizecore") {
+    sectionPicker.selectedIndex = -1;
+    bar.prepend(chapterMenu);
+  }
   dialog.scrollTop = 0;
+  highlightChapter();
   content.querySelectorAll("video[data-src]").forEach(watchAutoplayVideo);
   document.title = project.title + " — Lucas Klepa";
 }
