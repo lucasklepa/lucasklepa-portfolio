@@ -138,7 +138,7 @@ dialog::backdrop { background: #171717; }
 .host-views [role=group] { display: flex; gap: 24px; margin-bottom: 16px; }
 .host-views button { border: 0; background: transparent; padding: 8px 0; color: #62625f; font-size: clamp(14px,1.25vw,18px); }
 .host-views button[aria-pressed=true], .host-views button:hover { color: #171717; text-decoration: underline; text-underline-offset: 6px; }
-.results { grid-template-columns: repeat(4,1fr); gap: 24px; padding-block: calc(var(--space)*.5); margin: 0; border-top: 1px solid #c9c9c5; }
+.results { grid-template-columns: repeat(4,1fr); gap: 24px; padding-block: calc(var(--space)*.5); margin: 0; border-block: 1px solid #c9c9c5; }
 .results div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 10px; }
 .results dd { margin: 0; font-size: clamp(30px,4.2vw,66px); line-height: 1; letter-spacing: -.08em; font-weight: 600; }
 .results dt { font-size: clamp(14px,1.15vw,18px); color: #555550; max-width: 24ch; line-height: 1.4; }
@@ -233,12 +233,8 @@ dialog::backdrop { background: #171717; }
 .screens figure, .host-views { min-width: 0; }
 .host-views [role=group] { gap: 20px; }
 .host-views button { font-size: 15px; }
-.wizecore .results { background: #141414; color: white; padding: var(--gutter); gap: var(--gutter); border: none; }
-.results dt { color: #ddd; }
-.results dd { font-size: clamp(30px,3.7vw,56px); }
-.wizecore .campaign { margin-bottom: clamp(12px,1.6vw,24px); }
 .wizecore .campaign > img:last-child { background: var(--panel); }
-.wizecore .launch-film { margin-top: var(--space); }
+.wizecore .launch-film { margin-top: calc(var(--space)*.6); }
 .wizecore .launch-film figcaption { padding: 8px 0; align-items: baseline; }
 .tour { border-top: 1px solid #c9c9c5; margin-top: var(--space); padding-top: var(--space); display: grid; grid-template-columns: 5fr 7fr; column-gap: var(--column-gap); align-items: start; }
 .wizecore .tour-title { margin: 0; }
@@ -271,7 +267,6 @@ dialog::backdrop { background: #171717; }
 @media (max-width: 560px) {
   .wizecore .screens, .studio { padding: 18px 12px; }
   .host-views button, .fx-icons li { font-size: 14px; }
-  .wizecore .results { gap: 26px 12px; padding: 24px 14px; }
   .results dd { font-size: clamp(23px,7vw,36px); }
   .wizecore .launch-film figcaption { gap: 12px; }
   .launch-film .film-switch { margin-left: 0; }
