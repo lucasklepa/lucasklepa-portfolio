@@ -216,7 +216,7 @@ dialog::backdrop { background: #171717; }
 .case-study .case-lead h3 { font-size: clamp(30px,3.15vw,50px); }
 .case-study .spread h3 { position: sticky; top: 98px; }
 .case-study .spread p, .case-lead p { max-width: 62ch; }
-.team { padding-top: 30px; border-top: 1px solid #ccc; grid-template-columns: 1.65fr 1fr 1fr 1fr; gap: 20px; }
+.team { padding-top: 30px; border-top: 1px solid #ccc; grid-template-columns: 1.85fr 1fr 1fr 1fr .7fr; gap: 20px; }
 .team dt { line-height: 1.4; }
 .team dd { font-size: clamp(16px,1.45vw,22px); }
 .fx-icons li, .case-study .tone-icons figcaption { font: 500 1rem/1.3 "Barlow", sans-serif; letter-spacing: 0; }

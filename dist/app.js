@@ -25,7 +25,7 @@ const featuredProjects = [
       </div>
       <dl class="team led-team">
         <div><dt>UI / UX Design</dt><dd>Lucas Klepa<br>Gabriel Abussafi</dd></div>
-        <div><dt>Product Design</dt><dd>Gustavo Melles</dd></div>
+        <div><dt>Project Manager</dt><dd>Gustavo Melles</dd></div>
         <div><dt>Lead Development</dt><dd>Leandro Fortes</dd></div>
         <div><dt>Agencies</dt><dd>Upper ADucation<br>Alta Performance Web</dd></div>
         <div><dt>Back-end Development</dt><dd>Humberto Falcão</dd></div>
@@ -51,7 +51,7 @@ const featuredProjects = [
           <h3>Finding the people behind the ideas</h3>
           <p>A shared interest can be a better introduction than a job title. Alongside a photo and a short bio, members can add their skills and interests to their profiles. Recent activity gives visitors a sense of what someone is working on and a reason to send that first message.</p>
         </div>
-        <img src="assets/led-profiles.webp" width="1200" height="663" loading="lazy" decoding="async" alt="Profile editing on desktop and a member’s activity, connection and messaging options on mobile">
+        <img src="assets/led-profiles-v2.jpg" width="1200" height="663" loading="lazy" decoding="async" alt="Profile details on desktop and a member’s activity, connection and messaging options on mobile">
       </section>
       <section class="chapter">
         <div class="spread">
@@ -92,6 +92,7 @@ const featuredProjects = [
         <div><dt>Software Engineer</dt><dd>Pedro Nonino</dd></div>
         <div><dt>Electronic Engineer</dt><dd>Arthur Hiroyuki</dd></div>
         <div><dt>Project Manager</dt><dd>Matias Redard</dd></div>
+        <div><dt>Client</dt><dd>WizeMice</dd></div>
       </dl>
       <section class="chapter">
         <div class="spread">
