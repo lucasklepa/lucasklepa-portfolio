@@ -122,7 +122,7 @@ dialog::backdrop { background: #171717; }
 .case-study h3, .case-study p { margin: 0; text-wrap: pretty; }
 .case-study h3 { font-size: clamp(30px, 3.25vw, 50px); line-height: 1.1; letter-spacing: -.065em; font-weight: 600; text-wrap: balance; }
 .case-study p { font-size: clamp(16px, 1.35vw, 20px); line-height: 1.6; letter-spacing: -.025em; max-width: 62ch; }
-.case-lead, .spread, .pair, .screens, .results, .case-links { display: grid; }
+.case-lead, .spread, .pair, .results, .case-links { display: grid; }
 .case-lead, .spread { grid-template-columns: 1fr 1.35fr; gap: var(--column-gap); }
 .case-lead { padding-block: var(--space); grid-template-columns: 1.35fr 1fr; align-items: center; }
 .case-lead h3 { font-size: clamp(32px, 3.6vw, 56px); }
@@ -134,7 +134,6 @@ dialog::backdrop { background: #171717; }
 .pair { gap: clamp(16px,2vw,32px); }
 .research { grid-template-columns: 1fr 1.418fr; }
 .case-study figcaption { margin-top: 12px; color: #62625f; font-size: 14px; }
-.screens { background: #e6e6e3; padding: clamp(12px,4vw,70px); gap: clamp(24px,3vw,48px); }
 .desktop { align-items: center; }
 .host-views [role=group] { display: flex; gap: 24px; margin-bottom: 16px; }
 .host-views button { border: 0; background: transparent; padding: 8px 0; color: #62625f; font-size: clamp(14px,1.25vw,18px); }
@@ -152,7 +151,6 @@ dialog::backdrop { background: #171717; }
   .case-links { gap: 10px; }
   .results { grid-template-columns: 1fr 1fr; gap: 26px 12px; }
   .results dd { font-size: clamp(26px,7vw,48px); }
-  .screens { background: none; padding: 0; }
 }
 .case-lead { padding-bottom: calc(var(--space)*.55); }
 .case-lead p + p { margin-top: 1em; }
@@ -226,13 +224,13 @@ dialog::backdrop { background: #171717; }
 .case-study .identity { grid-template-columns: 1fr 1fr; }
 .research, .campaign { gap: clamp(12px,1.6vw,24px); }
 .case-study .screens, .studio {
-  padding: var(--gutter); background: var(--panel); gap: var(--gutter);
-  display: grid; align-items: center; grid-template-columns: minmax(0,4fr) minmax(0,7fr);
+  padding: clamp(20px,3vw,48px) var(--gutter) var(--gutter);
+  background: var(--panel);
 }
 .core-views [role=group] { flex-wrap: wrap; }
 .host-views > img { box-shadow: 0 10px 24px #12121a1a; }
-.host-views { min-width: 0; }
-.host-views [role=group] { gap: 20px; }
+.host-views { max-width: 1280px; margin-inline: auto; }
+.host-views [role=group] { gap: 20px; justify-content: center; }
 .host-views button { font-size: 15px; }
 .case-study .campaign > img:last-child { background: var(--panel); }
 .case-study .launch-film { margin-top: calc(var(--space)*.6); }
@@ -253,8 +251,6 @@ dialog::backdrop { background: #171717; }
 }
 @media (max-width: 900px) {
   .case-study .spread h3 { position: static; }
-  .case-study .screens, .studio { grid-template-columns: 1fr; gap: 26px; }
-  .screens .pedal, .studio > img:first-child { width: min(74%,400px); margin: auto; grid-row: auto; }
   .case-study .results { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 800px) {

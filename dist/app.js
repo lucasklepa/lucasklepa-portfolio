@@ -155,7 +155,6 @@ const featuredProjects = [
           <p>I built navigation around the signal chain so players could edit one effect without losing sight of the others. I kept the same terms and order of actions in WizeHost, our desktop plug-in. Learn it at home and you already know your way around the pedal.</p></div>
         </div>
         <div class="screens">
-          <img class="pedal" src="assets/wm-pedal.webp" srcset="assets/wm-pedal-sm.webp 720w, assets/wm-pedal.webp 1424w" sizes="auto, 91vw" width="1424" height="1092" loading="lazy" alt="WizeCore pedal with the signal chain and effect editor open">
           <div class="host-views core-views">
             <div role="group" aria-label="WizeCore touchscreen views">
               <button type="button" aria-pressed="true" aria-controls="core-presets">Presets</button>
@@ -175,7 +174,6 @@ const featuredProjects = [
           <p>We got feedback from real recording sessions while the pedal was still in development. And because both products use the same presets, a sound shared by one musician in WizeHost can go straight onto another’s pedal.</p></div>
         </div>
         <div class="studio">
-          <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
         <div class="host-views">
           <div role="group" aria-label="WizeHost desktop views">
             <button type="button" aria-pressed="true" aria-controls="host-eq">Signal chain</button>
