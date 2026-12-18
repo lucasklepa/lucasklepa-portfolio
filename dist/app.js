@@ -30,6 +30,7 @@ const featuredProjects = [
         <p>Most pedals I tried made it hard to share a preset or download one from another player. I wanted musicians to be able to discover a community-made sound, download it directly to the pedal and try it while they were still playing.</p></div>
       </div>
       <dl class="team">
+        <div><dt>Creative Director / Product Designer</dt><dd>Lucas Klepa</dd></div>
         <div><dt>Software Engineer</dt><dd>Pedro Nonino</dd></div>
         <div><dt>Electronic Engineer</dt><dd>Arthur Hiroyuki</dd></div>
         <div><dt>Project Manager</dt><dd>Matias Redard</dd></div>

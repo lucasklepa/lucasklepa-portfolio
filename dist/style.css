@@ -160,7 +160,7 @@ dialog::backdrop { background: #171717; }
 }
 .case-lead { padding-bottom: calc(var(--space)*.55); }
 .case-lead p + p { margin-top: 1em; }
-.team { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin: 0 0 calc(var(--space)*.65); }
+.team { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 20px; margin: 0 0 calc(var(--space)*.65); }
 .team dt { color: #62625f; font-size: 14px; }
 .team dd { font-weight: 600; font-size: clamp(17px,1.65vw,24px); margin: 6px 0 0; letter-spacing: -.04em; }
 .identity { grid-template-columns: 1fr 1.12fr; align-items: center; background: #111; color: white; gap: 0; }
@@ -183,11 +183,11 @@ dialog::backdrop { background: #171717; }
 @media (max-width: 800px) {
   .team { grid-template-columns: 1fr; gap: 14px; }
   .team div { display: flex; justify-content: space-between; gap: 14px; align-items: baseline; }
-  .team dd { text-align: right; margin: 0; }
+  .team dd { text-align: right; margin: 0; flex-shrink: 0; }
   .campaign { grid-template-columns: 1fr; }
 }
 @media (max-width: 530px) {
   .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); overflow-wrap: anywhere; }
-  .team dt { font-size: 13px; }
+  .team dt { font-size: 13px; text-wrap: balance; }
   .team dd { font-size: 16px; }
 }
