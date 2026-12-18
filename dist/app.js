@@ -23,6 +23,7 @@ const featuredProjects = [
   {
     slug: "wizecore", title: "WizeCore", cover: "wm-thumb.webp",
     category: "Creative direction / Product design",
+    summary: "A standalone pedal that brings desktop audio plug-ins to the stage, without the computer.",
     story: `
       <div class="case-lead">
         <h3>How do you take your favorite plug-ins on stage without bringing a computer?</h3>
@@ -136,7 +137,8 @@ const featuredProjects = [
       </section>`
   }
 ];
-const projects = featuredProjects;
+const projects = [...featuredProjects].sort((a, b) =>
+  Number(b.slug === "wizecore") - Number(a.slug === "wizecore"));
 
 const grid = document.querySelector("#projects");
 const dialog = document.querySelector("#project-dialog");
@@ -151,12 +153,24 @@ function coverSources(project, sizes) {
 
 for (const [index, project] of projects.entries()) {
   const card = document.createElement("a");
-  card.className = "project-card";
+  card.className = project.summary ? "project-card featured" : "project-card";
   card.href = "#project/" + project.slug;
-  card.innerHTML = `<div class="cover"><img ${coverSources(project, "(max-width: 700px) 91vw, 45vw")} src="assets/${project.cover}" alt="" ${index > 1 ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
-    <div class="card-caption"><h2 class="card-title">${project.title}</h2><span class="card-category">${project.category}</span></div>`;
+  card.innerHTML = `<div class="cover"><img ${coverSources(project, "(max-width: 760px) 91vw, 52vw")} src="assets/${project.cover}" alt="" ${index ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
+    <div class="card-caption">
+      <h3 class="card-title">${project.title}</h3>
+      <span class="card-category">${project.category}</span>
+      ${project.summary ? `<p>${project.summary}</p><span class="case-action">View case study</span>` : ""}
+    </div>`;
   card.addEventListener("click", () => { lastCard = card; });
   grid.append(card);
+}
+
+const viewButtons = document.querySelectorAll(".work-bar button");
+for (const button of viewButtons) {
+  button.addEventListener("click", () => {
+    grid.classList.toggle("list-view", button.dataset.view === "list");
+    viewButtons.forEach(option => option.setAttribute("aria-pressed", String(option === button)));
+  });
 }
 
 content.addEventListener("click", event => {
