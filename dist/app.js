@@ -19,9 +19,9 @@ const featuredProjects = [
     sections: ["Overview", "Projects", "Profiles", "Timeline", "Groups", "Devices"],
     story: `
       <div class="case-lead">
-        <h3>How do you keep a movement alive after the festival?</h3>
-        <div><p>Globo and Fundação Roberto Marinho created Movimento LED – Luz na Educação to bring attention to people changing education across Brazil. The Prêmio LED recognized their work. The Festival LED brought them together.</p>
-        <p>Comunidade LED launched at the first festival in 2022. My role as a UI/UX designer was to bring learning and conversation into the same space, where educators, students, entrepreneurs and creators could share what they were working on year-round.</p></div>
+        <h3>What happens after the awards are handed out?</h3>
+        <div><p>Across Brazil, people are finding new ways to teach and learn. Globo and Fundação Roberto Marinho created Movimento LED – Luz na Educação to give that work a wider audience. The Prêmio LED recognizes outstanding initiatives, and the Festival LED brings people together to exchange ideas.</p>
+        <p>I helped design Comunidade LED, a learning experience platform that pairs courses and project stories with member profiles, a shared timeline and discussion groups. Launched at the first festival in 2022, it gives educators, students, creators and organizations a place to learn from one another all year.</p></div>
       </div>
       <dl class="team led-team">
         <div><dt>UI / UX Design</dt><dd>Lucas Klepa<br>Gabriel Abussafi</dd></div>
@@ -35,43 +35,43 @@ const featuredProjects = [
       </dl>
       <section class="chapter">
         <div class="spread">
-          <h3>A closer look at the projects</h3>
-          <div><p>In the LED library, a program encouraging girls to pursue science sat alongside an initiative training young farmers. The challenge was to make projects from very different fields easy to explore together.</p>
-          <p>We gave each project a photograph, a name and a short description. Members could scan the collection, then open a project to see what it set out to do, where it ran and whom it reached.</p></div>
+          <h3>Giving projects a life beyond the prize</h3>
+          <div><p>In the project library, a program encouraging girls to pursue science sits alongside an initiative training young farmers. How do you help someone discover an idea from a field they might never think to explore?</p>
+          <p>We gave every project a simple introduction. A photograph, a title and a few lines about its purpose invite people to look closer. Inside, members can see where the initiative began, who it serves and what the team set out to change.</p></div>
         </div>
         <figure><img src="assets/comunidade-led-detail-1.jpg" width="1200" height="663" loading="lazy" decoding="async" alt="Desktop project cards alongside a mobile summary with the initiative’s category, scope and locations"></figure>
         <div class="spread led-follow">
-          <h3>What would it take to try this elsewhere?</h3>
-          <p>A short description could tell members what a project achieved, but how much work would it take to adapt it? We used a three-level scale to show when a group could get started with the resources on hand and when it might need extra funding or support.</p>
+          <h3>Could it work somewhere else?</h3>
+          <p>For a community interested in adapting a project, one of the first questions is what it would take to get started. We made that part of the project page. A three-level scale shows whether the idea is easy to put into practice or might require extra funding and support.</p>
         </div>
         <img src="assets/comunidade-led-detail-2.jpg" width="1200" height="663" loading="lazy" decoding="async" alt="Programa Futuras Cientistas on desktop and a three-level scale for replicating a project on mobile">
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>The people behind the work</h3>
-          <p>A student and a researcher might share an interest in science education without ever meeting at the festival. We designed profiles around interests, skills and recent activity so members could find common ground and start a conversation right there.</p>
+          <h3>Finding the people behind the ideas</h3>
+          <p>A shared interest can be a better introduction than a job title. Alongside a photo and a short bio, members can add their skills and interests to their profiles. Recent activity gives visitors a sense of what someone is working on and a reason to send that first message.</p>
         </div>
         <img src="assets/led-profiles.webp" width="1200" height="663" loading="lazy" decoding="async" alt="Profile editing on desktop and a member’s activity, connection and messaging options on mobile">
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>A window into work in progress</h3>
-          <p>The timeline gave members a way to share the work between milestones. They could post a workshop video, ask for feedback or put a question to a vote. On desktop, we placed upcoming events and active members beside the feed so people could see who was around and what was coming up.</p>
+          <h3>Sharing the work as it happens</h3>
+          <p>A project page captures the big picture. The timeline is where members can share the workshop that just ended, a video of an experiment or a question they’re still trying to answer. We brought text, photos, videos, GIFs and polls into a single feed so the community could follow along and weigh in.</p>
         </div>
         <img src="assets/led-timeline.webp" width="1200" height="663" loading="lazy" decoding="async" alt="Community timeline with a video post, a calendar and active members on desktop and a compact mobile feed">
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Conversations worth returning to</h3>
-          <div><p>We gave recurring topics a home of their own. In groups like Educando em Libras, members interested in teaching through Brazilian Sign Language could find one another and pick up a discussion weeks later.</p>
-          <p>The courses and forums also gave people who had never attended a festival a way in. They could come to learn about a subject and stay to compare experiences with others working on it.</p></div>
+          <h3>Keeping a conversation going</h3>
+          <div><p>A post can spark a discussion that lasts much longer than its time in the feed. We organized groups around subjects people wanted to revisit, from everyday classroom experiences to teaching in Libras, Brazilian Sign Language.</p>
+          <p>Within each group, members can ask questions, compare approaches and share what they’ve learned with people facing similar challenges.</p></div>
         </div>
         <img src="assets/led-groups.webp" width="1200" height="663" loading="lazy" decoding="async" alt="Conversas group directory and the mobile group page for Educando em Libras">
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>One community, across devices</h3>
-          <p>On desktop, the calendar, conversations and learning resources could sit side by side. On a phone, we brought one activity at a time into focus and tucked the rest into a menu. The same familiar labels and colors helped members move from a course to a conversation, whether they were at the festival or back home.</p>
+          <h3>From the festival to everyday life</h3>
+          <p>On desktop, we placed the feed alongside upcoming events and active members. On mobile, we gave the conversation the full width of the screen and kept courses, projects and groups within reach. Someone who discovered an initiative at the festival could follow its progress long after going home.</p>
         </div>
         <figure><img src="assets/led-overview.webp" width="1200" height="940" loading="lazy" decoding="async" alt="Comunidade LED across desktop and mobile, including the awards, learning resources, feed and event calendar"></figure>
       </section>`
