@@ -159,6 +159,7 @@ dialog::backdrop { background: #171717; }
 .team dt { color: #62625f; font-size: 14px; }
 .team dd { font-weight: 600; font-size: clamp(17px,1.65vw,24px); margin: 6px 0 0; letter-spacing: -.04em; }
 .identity { grid-template-columns: 1fr 1.12fr; align-items: center; background: #111; color: white; gap: 0; }
+.icon-board h4 { margin: 0 0 24px; text-align: center; font: 500 1.25rem/1.2 "Barlow", sans-serif; }
 .icon-board { padding: clamp(18px,2.2vw,34px); }
 .fx-icons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4,1fr); gap: 20px 6px; text-align: center; font-size: clamp(13px,1vw,15px); }
 .fx-icons li { text-wrap: balance; }

@@ -44,13 +44,14 @@ const featuredProjects = [
         <div class="pair identity">
           <img src="assets/wm-guide.webp" srcset="assets/wm-guide-sm.webp 720w, assets/wm-guide.webp 1168w" sizes="auto, 91vw" decoding="async" width="1168" height="949" loading="lazy" alt="WizeMice logo, color palette, gradients and Barlow typography">
           <div class="icon-board">
-            <ul class="fx-icons" aria-label="WizeMice effect icons">
+            <h4 id="wm-icon-title">WizeMice icons</h4>
+            <ul class="fx-icons" aria-labelledby="wm-icon-title">
               ${["Amplifier", "Cabinet", "Compression", "Delay", "Distortion", "Equalizer", "Filter", "Modulation", "Pitch", "Reverb", "Virtual instrument", "Volume"].map(label =>
                 `<li><img width="112" height="112" loading="lazy" alt="" src="assets/fx-${label.toLowerCase().replace(" ", "-")}.webp">${label}</li>`).join("")}
             </ul>
             <figure class="tone-icons">
               <div>${Array.from({ length: 7 }, (_, i) => `<img width="56" height="56" loading="lazy" alt="" src="assets/tone-${i}.webp">`).join("")}</div>
-              <figcaption>These icons come from Tone3000, a third-party library of community-made amp captures.</figcaption>
+              <figcaption>The seven icons in the bottom row belong to Tone3000, a third-party library of community-made amp captures.</figcaption>
             </figure>
           </div>
         </div>
