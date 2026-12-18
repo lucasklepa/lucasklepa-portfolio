@@ -21,30 +21,80 @@ const featuredProjects = [
     gallery: ["comunidade-led-detail-1.jpg", "comunidade-led-detail-2.jpg"]
   },
   {
-    slug: "wizecore", title: "WizeCore", cover: "wizecore.jpg",
+    slug: "wizecore", title: "WizeCore", cover: "wm-thumb.webp",
     category: "Creative direction / Product design",
     story: `
       <div class="case-lead">
-        <h3>How do you take your favorite audio plug-ins on stage without bringing a computer?</h3>
-        <p>At WizeMice, I designed the interface and visual identity for WizeCore, a standalone pedal that runs plug-ins and Neural Amp Modeler captures.</p>
+        <h3>How do you take your favorite plug-ins on stage without bringing a computer?</h3>
+        <p>A guitarist might switch to bass or keys halfway through a set. I wanted that musician to be able to bring one pedal, plug in each instrument and call up the sounds they’d built at home. That was the idea behind WizeCore, a standalone pedal that runs third-party audio plug-ins.</p>
       </div>
-      <section class="case-row">
-        <div><h3>From the desk to the stage</h3><p>When I interviewed musicians and tried other multi-effects pedals, I kept coming back to the moment a player needs to change sounds mid-song. At a desk, you can take your time dialing in a reverb. On stage, you need to see what’s active and make the switch with your foot.</p></div>
-        <figure><img src="assets/wizecore-prototype.jpg" loading="lazy" alt="Working WizeCore prototype on a wooden desk"><figcaption>Early prototype</figcaption></figure>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Research and development</h3>
+          <div><p>I tested multi-effects pedals and documented more than ten interviews with musicians. The biggest frustration was that players couldn’t install the third-party plug-ins they already relied on. Some pedals also lacked the inputs and outputs their setups required.</p>
+          <p>Even when the hardware fit, the workflow could get in the way. Players struggled to organize presets and move them between the pedal and its desktop companion. On stage, finding the right setting in a menu took time they didn’t have.</p></div>
+        </div>
+        <div class="pair research">
+          <figure><img src="assets/wm-prototype.webp" width="1305" height="864" loading="lazy" alt="Working touchscreen prototype in a clear enclosure connected to audio cables"><figcaption>Early WizeCore prototype</figcaption></figure>
+          <figure><img src="assets/wm-blueprint.webp" width="894" height="1192" loading="lazy" alt="Blueprint illustration of the pedal and its specifications"><figcaption>Blueprint post</figcaption></figure>
+        </div>
       </section>
-      <section class="case-row case-reverse">
-        <div><h3>Keeping the chain in view</h3><p>I mapped the main tasks in Figma and tested the interface with musicians. The signal chain stays visible while you edit a sound. Tap the reverb and its controls appear below, so you can adjust the decay without losing track of where the effect sits in the chain.</p></div>
-        <figure><img src="assets/wizecore-ui.jpg" loading="lazy" alt="WizeCore touchscreen showing two signal paths above three footswitches"><figcaption>Touchscreen and footswitch layout</figcaption></figure>
+      <section class="chapter">
+        <div class="spread">
+          <h3>A visual identity for WizeMice</h3>
+          <div><p>I started with a practical question. Could a musician recognize an effect before reading its name? I paired each effect category with a distinct icon and color, then used those pairings across the pedal and desktop interfaces.</p>
+          <p>I brought the logo, palette, icons and Barlow typeface together in a brand guide. On a small screen, the icons help players find their way. On a shirt, the same colors bring a technical drawing of the pedal to life.</p></div>
+        </div>
+        <div class="pair identity">
+          <img src="assets/wm-brand.webp" width="1168" height="949" loading="lazy" alt="WizeMice logo, color palette, effect symbols and Barlow typography">
+          <img src="assets/wm-shirt.webp" width="978" height="944" loading="lazy" alt="Black WizeMice shirt with a small chest logo and an exploded view of the pedal on the back">
+        </div>
       </section>
-      <section class="case-wide">
-        <div><h3>The desktop version</h3><p>On <a href="https://wizemice.com/wizehost/">WizeHost</a>, I used the extra space for a preset browser alongside the chain. The same colors and symbols identify each effect on both screens, so a player who builds a sound on a computer can recognize it on the pedal.</p></div>
-        <img class="detail-image" src="assets/wizecore-host.jpg" loading="lazy" alt="WizeHost desktop interface with the preset browser beside the signal chain and effect controls">
+      <section class="chapter">
+        <div class="spread">
+          <h3>Everything within reach</h3>
+          <div><p>On a desktop, you can keep a plug-in browser, a signal chain and an editor open at once. On a pedal, fitting all three onto one screen would make every control harder to touch.</p>
+          <p>I wanted players to keep the controls they knew from desktop software without having to learn a new set of menus. When you’re choosing a sound, the browser gets the full screen. Once you’ve chosen, you can see how the signal travels through each effect. Tap one to edit its settings while the rest of the chain stays in view.</p></div>
+        </div>
+        <div class="screens">
+          <figure><img src="assets/wm-browse.webp" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"><figcaption>Choosing an amp and cabinet</figcaption></figure>
+          <figure><img src="assets/wm-chain.webp" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects"><figcaption>Tracing two signal paths from input to output</figcaption></figure>
+        </div>
       </section>
-      <section class="case-wide">
-        <div><h3>Introducing WizeCore</h3><p>I carried the interface colors into the product film and <a href="https://wizemice.com/wizecore/">launch page</a>. In the opening sequence, the footswitches light up before the screen comes into view. That first glimpse gives guitarists a familiar place to start. I shared the film with guitar communities on Reddit to hear how they’d use the pedal in their own rigs.</p></div>
-        <figure><video class="detail-image" width="1600" height="900" aria-label="WizeCore product film, silent excerpt" controls playsinline preload="none" poster="assets/wizecore-film.jpg" src="assets/wizecore-film.mp4"></video>
-          <figcaption>Product film / 30-second silent excerpt</figcaption>
-        </figure>
+      <section class="chapter">
+        <div class="spread desktop">
+          <div><h3>Testing the pedal on a desktop</h3>
+          <p>We released the software inside WizeCore as a free desktop audio plug-in called WizeHost. While the hardware was still in development, musicians could already test the software in their own sessions and tell us what needed work.</p>
+          <p>They could also build and share presets designed to work on WizeCore once the pedal ships. Those exchanges gave the first users a reason to come back and introduced the pedal to other musicians.</p></div>
+          <img src="assets/wm-laptop.webp" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
+        </div>
+        <div class="host-views">
+          <div role="group" aria-label="WizeHost desktop views">
+            <button type="button" aria-pressed="true" aria-controls="host-eq">Signal chain</button>
+            <button type="button" aria-pressed="false" aria-controls="host-library">Sound library</button>
+          </div>
+          <img id="host-eq" src="assets/wm-eq.webp" width="1500" height="750" loading="lazy" alt="WizeHost signal chain with an equalizer open below it">
+          <img id="host-library" hidden src="assets/wm-library.webp" width="1500" height="750" loading="lazy" alt="WizeHost library of amp and cabinet captures beside saved presets">
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Finding an audience before launch</h3>
+          <div><p>Long before the official campaign, I started small. I posted WizeCore in Reddit communities where musicians were already talking about pedals and plug-ins. It was a grassroots way to reach the people most likely to use WizeCore.</p>
+          <p>When the campaign began, I used the product film to show the pedal in action and built the WizeCore site around one invitation to join the waitlist. WizeHost gave them something they could try right away. I also designed the pitch deck that helped attract investors.</p></div>
+        </div>
+        <dl class="results">
+          <div><dt>Reddit upvotes before the campaign</dt><dd>2,000+</dd></div>
+          <div><dt>YouTube views in the first week</dt><dd>150,000+</dd></div>
+          <div><dt>WizeCore website waitlist sign-ups</dt><dd>2,500+</dd></div>
+          <div><dt>WizeHost downloads, Oct–Dec 2026</dt><dd>10,000+</dd></div>
+        </dl>
+        <video class="detail-image" width="1600" height="900" aria-label="Scrolling through the WizeHost and WizeCore websites" controls playsinline preload="none" poster="assets/wm-sites.jpg" src="assets/wm-sites.mp4"></video>
+        <nav class="case-links" aria-label="Explore WizeMice">
+          <a href="https://wizemice.com/wizecore/" target="_blank" rel="noopener">Visit WizeCore</a>
+          <a href="https://wizemice.com/wizehost/" target="_blank" rel="noopener">Visit WizeHost</a>
+          <a href="https://www.youtube.com/watch?v=hrKP9CslvL0" target="_blank" rel="noopener">Watch the film on YouTube</a>
+        </nav>
       </section>`
   }
 ];
@@ -66,7 +116,17 @@ for (const [index, project] of projects.entries()) {
   grid.append(card);
 }
 
+content.addEventListener("click", event => {
+  const button = event.target.closest(".host-views button");
+  if (!button) return;
+  for (const option of content.querySelectorAll(".host-views button")) {
+    option.setAttribute("aria-pressed", String(option === button));
+    document.getElementById(option.getAttribute("aria-controls")).hidden = option !== button;
+  }
+});
+
 function renderRoute() {
+  content.querySelector("video")?.pause();
   const slug = location.hash.startsWith("#project/") ? location.hash.slice(9) : "";
   const index = projects.findIndex(project => project.slug === slug);
   if (index < 0) {
