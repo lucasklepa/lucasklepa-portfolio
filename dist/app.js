@@ -91,9 +91,9 @@ const featuredProjects = [
     summary: "A standalone pedal that brings desktop audio plug-ins to the stage, without the computer.",
     story: `
       <div class="case-lead">
-        <h3>How do you take your favorite plug-ins on stage without bringing a computer?</h3>
-        <div><p>WizeCore is a standalone pedal for guitar, bass, keys, vocals and any other instrument you want to run through effects. I designed the interface around a musician’s sound, whatever the source.</p>
-        <p>Most pedals I tried made it hard to share a preset or download one from another player. I wanted musicians to be able to discover a community-made sound, download it directly to the pedal and try it while they were still playing.</p></div>
+        <h3>Your plug-ins on stage, without a laptop</h3>
+          <div><p>WizeCore is a standalone pedal for guitar, bass, keys, vocals and more. It lets you play live with the same plug-ins you use in the studio.</p>
+          <p>Most pedals I tried made sharing sounds a hassle. I wanted musicians to swap presets and download new sounds directly to the pedal.</p></div>
       </div>
       <dl class="team">
         <div><dt>Creative Director / Product Designer</dt><dd>Lucas Klepa</dd></div>
@@ -104,9 +104,8 @@ const featuredProjects = [
       </dl>
       <section class="chapter">
         <div class="spread">
-          <h3>A visual identity for WizeMice</h3>
-          <div><p>I started with a practical question. Could a musician recognize an effect before reading its name? I paired each effect category with a distinct icon and color, then used those pairings across the pedal and desktop interfaces.</p>
-          <p>I built the rest of the identity around that palette. The gradients in the WizeMice mark echo the colors on the screen, and the same typeface carries through from the software to the website. I wanted people to recognize WizeMice even when the logo wasn’t in sight.</p></div>
+          <h3>The WizeMice identity</h3>
+          <div><p>On stage, you need to spot an effect at a glance. That’s where I started with the WizeMice identity. The same colors and symbols became familiar cues across the pedal, desktop plug-in and website.</p></div>
         </div>
         <div class="pair identity">
           <img src="assets/wm-guide.webp" srcset="assets/wm-guide-sm.webp 720w, assets/wm-guide.webp 1168w" sizes="auto, 91vw" decoding="async" width="1168" height="949" loading="lazy" alt="WizeMice logo, color palette, gradients and Barlow typography">
@@ -125,34 +124,32 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Research and development</h3>
-          <div><p>I interviewed musicians and tested multi-effects pedals to understand where players ran into trouble. The biggest frustration was that players couldn’t install the third-party plug-ins they already relied on. Some pedals also lacked the inputs and outputs their setups required.</p>
-          <p>Even when the hardware fit, the workflow could get in the way. Players struggled to organize presets and move them between the pedal and its desktop companion. On stage, finding the right setting in a menu took time they didn’t have.</p></div>
+          <h3>What musicians needed</h3>
+          <div><p>The musicians I interviewed wanted to use their favorite third-party plug-ins, but most pedals wouldn’t let them.</p>
+          <p>Some pedals lacked the inputs and outputs players needed. Others made it hard to sync presets or adjust effects mid-song.</p></div>
         </div>
         <div class="pair research">
           <figure><img src="assets/wm-early.webp" srcset="assets/wm-early-sm.webp 720w, assets/wm-early.webp 1137w" sizes="auto, 91vw" width="1137" height="1068" loading="lazy" alt="First prototype with two knobs and a dark display in a clear enclosure"><figcaption>Early WizeCore prototype</figcaption></figure>
-          <figure><img src="assets/wm-prototype.webp" srcset="assets/wm-prototype-sm.webp 720w, assets/wm-prototype.webp 1305w" sizes="auto, 91vw" decoding="async" width="1305" height="864" loading="lazy" alt="Working touchscreen prototype in a clear enclosure connected to audio cables"><figcaption>Later prototype with the interface running</figcaption></figure>
+          <figure><img src="assets/wm-prototype.webp" srcset="assets/wm-prototype-sm.webp 720w, assets/wm-prototype.webp 1305w" sizes="auto, 91vw" decoding="async" width="1305" height="864" loading="lazy" alt="Working touchscreen prototype in a clear enclosure connected to audio cables"><figcaption>Working prototype</figcaption></figure>
         </div>
       </section>
       <section class="chapter">
         <div class="spread">
           <h3>Everything within reach</h3>
-          <div><p>The hardest part of designing WizeCore was keeping the full desktop toolset within reach on a small touchscreen. Shrinking the desktop layout made the controls too small to tap. Burying them in menus made it easy to lose your place in the chain.</p>
-          <p>I made the signal chain the starting point for navigation. Tap an empty slot to browse sounds full screen. Choose a sound and you’re back in the chain, with the new effect in place. Tap the effect to edit it without losing sight of the signal path.</p>
-          <p>The layout changes with the task, but the icons, terminology and order of actions stay familiar across WizeCore and WizeHost. Players can move from a mouse to a touchscreen without relearning how to build a sound.</p></div>
+          <div><p>The hardest part was fitting desktop editing tools onto a small touchscreen without cutting features or burying them in menus.</p>
+          <p>I built navigation around the signal chain. Musicians could edit an effect without losing their place. Keeping the same steps on desktop and pedal meant they only had to learn them once.</p></div>
         </div>
         <div class="screens">
           <img class="pedal" src="assets/wm-pedal.webp" srcset="assets/wm-pedal-sm.webp 720w, assets/wm-pedal.webp 1424w" sizes="auto, 91vw" width="1424" height="1092" loading="lazy" alt="WizeCore pedal with the signal chain and effect editor open">
-          <figure><img src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"><figcaption>Choosing an amp and cabinet</figcaption></figure>
-          <figure><img src="assets/wm-chain.webp" srcset="assets/wm-chain-sm.webp 720w, assets/wm-chain.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects"><figcaption>Tracing two signal paths from input to output</figcaption></figure>
+          <figure><img src="assets/wm-browse.webp" srcset="assets/wm-browse-sm.webp 720w, assets/wm-browse.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore browser showing filters and amp and cabinet models"></figure>
+          <figure><img src="assets/wm-chain.webp" srcset="assets/wm-chain-sm.webp 720w, assets/wm-chain.webp 1280w" sizes="auto, 91vw" decoding="async" width="1280" height="400" loading="lazy" alt="WizeCore signal chain with two parallel rows of color-coded effects"></figure>
         </div>
       </section>
       <section class="chapter">
         <div class="spread desktop">
-          <h3>One sound, from studio to stage</h3>
-          <div>
-          <p>WizeHost is a free desktop plug-in for building, recording and sharing sounds. You can use it on its own, without a pedal.</p>
-          <p>I built the WizeMice experience around presets that travel between musicians and devices. A sound you record at home or discover in the community will be ready to take on stage with WizeCore.</p></div>
+          <h3>From studio to stage</h3>
+          <div><p>We released the software behind WizeCore as WizeHost, a free desktop plug-in. Musicians can record with it and share presets without owning the pedal.</p>
+          <p>We got feedback from real sessions before launch, and players could bring those same presets to WizeCore.</p></div>
         </div>
         <div class="studio">
           <img src="assets/wm-laptop.webp" srcset="assets/wm-laptop-sm.webp 720w, assets/wm-laptop.webp 1058w" sizes="auto, 91vw" decoding="async" width="1058" height="706" loading="lazy" alt="Laptop running WizeHost with a preset browser and two signal paths">
@@ -168,12 +165,12 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Finding an audience before launch</h3>
-          <div><p>Before the campaign began, I shared WizeCore in Reddit communities where musicians were already comparing pedals and plug-ins. A blueprint post gave people a closer look at the hardware and a way to ask questions about their own setups.</p>
-          <p>Our product film was the first video on the WizeMice YouTube channel. It passed 150,000 views in its first week. I built the WizeCore website around the waitlist and designed the pitch deck that helped attract investors.</p></div>
+          <h3>Finding an audience</h3>
+          <div><p>I shared early work on Reddit to hear from musicians before the campaign. Our launch film was WizeMice’s first YouTube video.</p>
+          <p>I also designed the waitlist site and the pitch deck that helped attract investors.</p></div>
         </div>
         <div class="pair campaign">
-          <figure><img src="assets/wm-blueprint.webp" srcset="assets/wm-blueprint-sm.webp 720w, assets/wm-blueprint.webp 894w" sizes="auto, 91vw" decoding="async" width="894" height="1192" loading="lazy" alt="Blueprint illustration of the pedal and its specifications"><figcaption>Blueprint post</figcaption></figure>
+          <figure><img src="assets/wm-blueprint.webp" srcset="assets/wm-blueprint-sm.webp 720w, assets/wm-blueprint.webp 894w" sizes="auto, 91vw" decoding="async" width="894" height="1192" loading="lazy" alt="Blueprint illustration of the pedal and its specifications"></figure>
           <img src="assets/wm-shirt.webp" srcset="assets/wm-shirt-sm.webp 720w, assets/wm-shirt.webp 978w" sizes="auto, 91vw" decoding="async" width="978" height="944" loading="lazy" alt="Black WizeMice shirt with a small chest logo and an exploded view of the pedal on the back">
         </div>
         <dl class="results">
