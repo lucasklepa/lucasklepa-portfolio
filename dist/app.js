@@ -51,7 +51,7 @@ const featuredProjects = [
             </ul>
             <figure class="tone-icons">
               <div>${Array.from({ length: 7 }, (_, i) => `<img width="56" height="56" loading="lazy" alt="" src="assets/tone-${i}.webp">`).join("")}</div>
-              <figcaption>The seven icons in the bottom row belong to Tone3000, a third-party library of community-made amp captures.</figcaption>
+              <figcaption>Icons belonging to Tone3000, a third-party library of community-made amp captures.</figcaption>
             </figure>
           </div>
         </div>
