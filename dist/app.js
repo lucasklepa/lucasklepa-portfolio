@@ -165,14 +165,6 @@ for (const [index, project] of projects.entries()) {
   grid.append(card);
 }
 
-const viewButtons = document.querySelectorAll(".work-bar button");
-for (const button of viewButtons) {
-  button.addEventListener("click", () => {
-    grid.classList.toggle("list-view", button.dataset.view === "list");
-    viewButtons.forEach(option => option.setAttribute("aria-pressed", String(option === button)));
-  });
-}
-
 content.addEventListener("click", event => {
   const filmButton = event.target.closest(".film-poster, .film-switch");
   if (filmButton) {
