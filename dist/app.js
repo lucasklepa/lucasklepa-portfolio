@@ -73,9 +73,15 @@ const featuredProjects = [
         </div>
         <figure><img src="assets/led-overview.webp" width="1200" height="940" loading="lazy" decoding="async" alt="Comunidade LED across desktop and mobile, including the awards, learning resources, feed and event calendar"></figure>
         <div class="spread led-follow">
-          <h3>1,600 registered users</h3>
-          <p>By December 2023, about 20 months after the April 2022 launch.</p>
+          <h3>Movimento LED in 2023</h3>
+          <p>The platform grew from over 980 users in 2022 to 1,600 by the end of 2023. That year, six projects won R$200,000 each and the public chose a seventh to receive R$100,000.</p>
         </div>
+        <dl class="results">
+          <div><dt>Registered platform users</dt><dd>1,600</dd></div>
+          <div><dt>LED ambassadors from past winners and finalists</dt><dd>30</dd></div>
+          <div><dt>Prêmio LED entries</dt><dd>2,000+</dd></div>
+          <div><dt>Winning projects, including the public vote</dt><dd>7</dd></div>
+        </dl>
       </section>`
   },
   {
