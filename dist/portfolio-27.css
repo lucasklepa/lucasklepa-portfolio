@@ -315,10 +315,8 @@ dialog::backdrop { background: #171717; }
 .brand-weight-grid .weight-medium { font-weight: 500; }
 .brand-weight-grid .weight-extralight { font-weight: 200; }
 .identity .icon-board { justify-content: center; gap: 0; }
-.icon-board-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #424242; }
+.icon-board-head { display: flex; align-items: end; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #424242; }
 .icon-board h4 { margin: 0; text-align: left; font: 500 clamp(20px,2vw,28px)/1.1 Barlow,sans-serif; }
-.icon-count { display: flex; align-items: baseline; gap: 6px; color: #f4f4f4; font: 700 clamp(24px,3vw,38px)/.9 Barlow,sans-serif; }
-.icon-count small { color: #888; font: 400 12px/1 Barlow,sans-serif; text-transform: uppercase; letter-spacing: .08em; }
 .identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 16px; text-align: left; }
 .identity .fx-icons li { display: grid; grid-template-columns: 2ch 42px minmax(0,1fr); align-items: center; gap: 8px; border-bottom: 1px solid #323232; padding: 10px 0; text-align: left; }
 .icon-index { color: #777; font-size: 10px; font-variant-numeric: tabular-nums; }
@@ -341,7 +339,6 @@ dialog::backdrop { background: #171717; }
   .identity .fx-icons li { grid-template-columns: 2ch 36px minmax(0,1fr); gap: 6px; padding: 9px 0; }
   .identity .fx-icons li img { width: 36px; }
   .icon-board-head { margin-bottom: 12px; }
-  .icon-count { font-size: 26px; }
 }
 
 @media (max-width: 560px) {

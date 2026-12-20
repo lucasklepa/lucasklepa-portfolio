@@ -125,7 +125,6 @@ const featuredProjects = [
           <div class="icon-board">
             <div class="icon-board-head">
               <h4 id="wm-icon-title">WizeMice icons</h4>
-              <span class="icon-count" aria-label="12 icons">12<small>icons</small></span>
             </div>
             <ul class="fx-icons" aria-labelledby="wm-icon-title">
               ${["Amplifier", "Cabinet", "Compression", "Delay", "Distortion", "Equalizer", "Filter", "Modulation", "Pitch", "Reverb", "Virtual instrument", "Volume"].map((label,index) =>
@@ -133,7 +132,7 @@ const featuredProjects = [
             </ul>
             <figure class="tone-icons">
               <div>${Array.from({ length: 7 }, (_, i) => `<img width="56" height="56" loading="lazy" alt="" src="assets/tone-${i}.webp">`).join("")}</div>
-              <figcaption>Icons belonging to Tone3000, a third-party library of community-made amp captures.</figcaption>
+              <figcaption>From Tone3000’s community-made amp capture library.</figcaption>
             </figure>
           </div>
         </div>
