@@ -9,9 +9,45 @@ const featuredProjects = [
   {
     slug: "next-level-medical", title: "Next Level Medical", cover: "next-level-medical.jpeg",
     category: "Product / UI & UX",
-    description: "A learning experience platform for physicians, offering on-demand courses focused on plastic surgery and cosmetic procedures.",
-    credits: "UI / UX design — Lucas Klepa\nArt direction — Bruno Diza\nProduct design — Gustavo Melles\nAgencies — Upper ADucation / Alta Performance Web",
-    gallery: ["next-level-medical-detail-1.png", "next-level-medical-detail-2.png"]
+    sections: ["Overview", "Journey", "Course experience", "Practice growth"],
+    story: `
+      <div class="case-lead">
+        <h3>From course library to learning journey</h3>
+        <div><p>Next Level Medical teaches plastic surgeons both surgical technique and the business of running a practice. Its earlier platform made courses available, but left learners to work out what to take next and how to return to useful material.</p>
+        <p>I designed a more connected experience: discover a course, follow its lessons, and keep the conversation and study resources close by. The goal was to make learning easier to pick up between a surgeon’s other commitments.</p></div>
+      </div>
+      <dl class="team">
+        <div><dt>UI / UX Design</dt><dd>Lucas Klepa</dd></div>
+        <div><dt>Art Direction</dt><dd>Bruno Diza</dd></div>
+        <div><dt>Product Design</dt><dd>Gustavo Melles</dd></div>
+        <div><dt>Development</dt><dd>Humberto Falcão<br>Henrique Guerra</dd></div>
+        <div><dt>Agencies</dt><dd>Upper ADucation<br>Alta Performance Web</dd></div>
+      </dl>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Make the next step clear</h3>
+          <p>The landing and course discovery screens set up a simple route from browsing to starting. Course context stays visible, so learners can compare options and understand where a program leads before committing their time.</p>
+        </div>
+        <img src="assets/next-level-medical-detail-2.png" width="1200" height="663" loading="lazy" alt="Responsive landing and course discovery screens designed to guide learners from browsing into a course">
+      </section>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Keep the lesson useful after play</h3>
+          <p>Course pages bring the lesson, supporting material, and discussion into one flow. Learners can follow a program in smaller steps, revisit a point, and ask questions in context instead of losing their place across separate tools.</p>
+        </div>
+        <img src="assets/next-level-medical-detail-1.png" width="1200" height="663" loading="lazy" alt="Course interface connecting lesson playback, modular learning, study materials, and peer discussion">
+      </section>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Support the whole practice</h3>
+          <p>Technical learning and practice growth sit side by side. That gives the platform room to support the decisions around a procedure as well as the work of building a sustainable clinic.</p>
+        </div>
+        <dl class="results nlm-results">
+          <div><dt>Weekly learning tracks: technique and business</dt><dd>2</dd></div>
+          <div><dt>Course moments: watch, discuss, revisit</dt><dd>3</dd></div>
+          <div><dt>Designed for learning on demand</dt><dd>Anytime</dd></div>
+        </dl>
+      </section>`
   },
   {
     slug: "comunidade-led", title: "Comunidade LED", cover: "comunidade-led.jpeg",
