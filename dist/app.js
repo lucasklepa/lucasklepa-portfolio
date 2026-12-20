@@ -24,8 +24,7 @@ const featuredProjects = [
           <p>The edit gives each moment room to land, then tightens the rhythm as kickoff gets closer. Motion links the cuts and adds energy without distracting from the match-up.</p>
         </div>
         <div class="pair">
-          <img src="assets/der-klassiker-detail-1.jpeg" width="854" height="480" loading="lazy" alt="Frame from the 2023 Der Klassiker campaign film">
-          <img src="assets/der-klassiker-detail-2.jpeg" width="854" height="480" loading="lazy" alt="Frame from the 2023 Der Klassiker campaign film">
+          ${["Sequence-01.00_00_03_12.Still001.jpeg","Sequence-01.00_00_29_11.Still007.jpeg","Sequence-01.00_00_30_04.Still006.jpeg","Sequence-01.00_00_32_14.Still003.jpeg","Sequence-01.00_00_50_14.Still005.jpeg","Sequence-01.00_00_55_12.Still004.jpeg"].map((file,i)=>`<img src="https://raw.githubusercontent.com/lucasklepa/lucasklepa.webflow/main/images/${file}" width="854" height="480" loading="lazy" alt="Der Klassiker campaign film still ${i+1}">`).join("")}
         </div>
       </section>
       <section class="chapter">
