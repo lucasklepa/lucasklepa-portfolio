@@ -111,18 +111,16 @@ const featuredProjects = [
         <div class="pair identity">
           <div class="brand-board">
             <img class="brand-logo" src="assets/brand/WmHorizontalColor.svg" width="674" height="105" loading="lazy" alt="WizeMice">
-            <div class="brand-palette" aria-label="WizeMice color palette">
-              <div class="brand-colors">
-                ${["AB7BFF","F96FE9","31D0F3","20E9B5","FAD461","F57A3E","FA494C","121212","1B1B1B","4D4D4D","DFDFDF","F4F4F4"].map((hex,i) =>
-                  `<span><img src="assets/brand/Ellipse${i+6}.svg" loading="lazy" alt="">#${hex}</span>`).join("")}
-              </div>
-              <div class="brand-gradient"></div>
-              <div class="brand-colors brand-stops">
-                ${["FA494C","FFE38E","31D0F3","20E9B5"].map((hex,i) =>
-                  `<span><img class="stop-arrow" src="assets/brand/Vector${183+i}.svg" loading="lazy" alt=""><img src="assets/brand/Ellipse${i+2}.svg" loading="lazy" alt="">#${hex}</span>`).join("")}
+            <img class="brand-palette" src="assets/brand/wizecore-color-palette.svg" width="563" height="347" loading="lazy" alt="WizeMice palette: a spectrum strip, seven effect colors and five neutral colors">
+            <div class="brand-type" aria-label="Barlow typeface specimen">
+              <div class="brand-type-head"><strong>Barlow</strong><span class="brand-type-sample" aria-hidden="true">Aa</span></div>
+              <div class="brand-weight-grid">
+                <span class="weight-bold"><b>Bold</b><small>700</small></span>
+                <span class="weight-regular">Regular<small>400</small></span>
+                <span class="weight-medium">Medium<small>500</small></span>
+                <span class="weight-extralight">ExtraLight<small>200</small></span>
               </div>
             </div>
-            <div class="brand-type"><strong>Barlow</strong><div><b>Bold</b><span>Regular</span><span>Medium</span><span>ExtraLight</span></div></div>
           </div>
           <div class="icon-board">
             <h4 id="wm-icon-title">WizeMice icons</h4>

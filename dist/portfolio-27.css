@@ -302,19 +302,18 @@ dialog::backdrop { background: #171717; }
 }
 .brand-board { container-type: inline-size; gap: 30px; border-right: 1px solid #424242; }
 .brand-board .brand-logo { width: 74%; aspect-ratio: 674/105; margin: 4% auto; }
-.brand-palette { background: #f4f4f4 url('assets/brand/Rectangle337.svg') center/100% 100% no-repeat; color: #121212; padding: 5%; font: 400 clamp(12px,2.7cqw,17px)/1.2 Barlow,sans-serif; }
-.brand-colors { display: grid; grid-template-columns: repeat(4,1fr); gap: 2.8cqw 1.4cqw; }
-.brand-colors span { display: flex; align-items: center; gap: 1.2cqw; position: relative; }
-.brand-colors img { width: 4.1cqw; aspect-ratio: 1; }
-.brand-gradient { background: var(--spectrum); height: 5cqw; margin: 4cqw 0 3cqw; }
-.brand-colors .stop-arrow { position: absolute; bottom: 50%; left: 2cqw; width: auto; height: 7.5cqw; aspect-ratio: auto; }
-.brand-colors span:first-child .stop-arrow { left: 1cqw; }
-.brand-type { display: flex; align-items: center; justify-content: space-between; gap: 5%; padding: 2% 0; }
-.brand-type strong { background: var(--spectrum); color: #121212; padding: .08em .25em .14em; border-radius: .1em; font: 700 10cqw/1 Barlow,sans-serif; }
-.brand-type div { display: grid; grid-template-columns: auto auto; gap: 1.5cqw 4cqw; font-size: 4cqw; }
-.brand-type b { font-weight: 700; }
-.brand-type span:nth-child(2) { font-weight: 400; }
-.brand-type span:last-child { font-weight: 200; }
+.brand-palette { display: block; width: 100%; height: auto; }
+.brand-type { display: grid; gap: clamp(18px,3cqw,28px); padding: 5% 0 0; border-top: 1px solid #424242; }
+.brand-type-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.brand-type-head strong { color: #f4f4f4; font: 700 clamp(42px,9cqw,78px)/.88 Barlow,sans-serif; letter-spacing: -.055em; }
+.brand-type-sample { color: transparent; -webkit-text-stroke: 1px #f4f4f4; font: 200 clamp(52px,10cqw,82px)/.8 Barlow,sans-serif; letter-spacing: -.075em; }
+.brand-weight-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+.brand-weight-grid > span { display: flex; flex-direction: column; gap: 7px; border-top: 1px solid #424242; padding-top: 9px; color: #f4f4f4; font: 400 clamp(11px,2.5cqw,17px)/1.1 Barlow,sans-serif; }
+.brand-weight-grid small { color: #888; font: 400 .72em/1 Barlow,sans-serif; }
+.brand-weight-grid .weight-bold { font-weight: 700; }
+.brand-weight-grid .weight-regular { font-weight: 400; }
+.brand-weight-grid .weight-medium { font-weight: 500; }
+.brand-weight-grid .weight-extralight { font-weight: 200; }
 .identity .icon-board { justify-content: center; }
 .identity .fx-icons li img { width: clamp(52px,4.7vw,72px); }
 @media(max-width: 1080px) {
@@ -325,13 +324,11 @@ dialog::backdrop { background: #171717; }
 @media(max-width: 560px) {
   .case-study .identity { --inset: 18px; }
   .brand-board { gap: 20px; }
-  .brand-colors { grid-template-columns: 1fr 1fr; gap: 10px 5%; }
-  .brand-colors img { width: 16px; }
-  .brand-colors span { gap: 7px; }
-  .brand-stops { grid-template-columns: repeat(4,1fr); gap: 0; font-size: clamp(10px,3.3cqw,13px); }
-  .brand-stops span { display: block; }
-  .brand-stops img, .brand-stops .stop-arrow { display: none; }
-  .brand-type div { font-size: max(12px,4cqw); }
+  .brand-type { gap: 16px; }
+  .brand-type-head strong { font-size: clamp(38px,12cqw,62px); }
+  .brand-type-sample { font-size: clamp(48px,14cqw,70px); }
+  .brand-weight-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .brand-weight-grid > span { font-size: clamp(12px,4cqw,16px); }
   .identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 4px; }
   .identity .fx-icons li img { width: 46px; }
 }
