@@ -44,7 +44,7 @@ const featuredProjects = [
         </div>
         <dl class="results">
           <div><dt>Sign-ups</dt><dd>1,500+</dd></div>
-          <div><dt>Paid learners</dt><dd>200+</dd></div>
+          <div><dt>Courses sold</dt><dd>500+</dd></div>
           <div><dt>Full courses</dt><dd>20+</dd></div>
         </dl>
       </section>`
