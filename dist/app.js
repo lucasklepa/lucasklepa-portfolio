@@ -39,13 +39,13 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Learn surgery. Grow your practice.</h3>
-          <p>The platform brings together surgical technique and the business skills needed to run a practice. Courses are available on demand, with discussion and study materials alongside each lesson.</p>
+          <h3>Six months after launch</h3>
+          <p>The platform had:</p>
         </div>
-        <dl class="results nlm-results">
-          <div><dt>Weekly learning tracks</dt><dd>2</dd></div>
-          <div><dt>Lesson tools: video, discussion, materials</dt><dd>3</dd></div>
-          <div><dt>Watch and revisit lessons</dt><dd>Anytime</dd></div>
+        <dl class="results">
+          <div><dt>Sign-ups</dt><dd>1,500+</dd></div>
+          <div><dt>Paid learners</dt><dd>200+</dd></div>
+          <div><dt>Full courses</dt><dd>20+</dd></div>
         </dl>
       </section>`
   },
