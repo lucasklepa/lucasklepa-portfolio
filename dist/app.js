@@ -2,9 +2,42 @@ const featuredProjects = [
   {
     slug: "der-klassiker", title: "Der Klassiker", year: "2023", cover: "der-klassiker.jpeg",
     category: "Motion / Film",
-    description: "An advertising film for the 2023 German football derby between Borussia Dortmund and Bayern Munich, created for the Bundesliga.",
-    credits: "Video editing / Motion — Lucas Klepa\nCreative direction — Gabriel Mesquita\nArt direction — Felipe Martins\nAgency — M&C Saatchi Sport & Entertainment\nClient — Bundesliga / DFL",
-    gallery: ["der-klassiker-detail-1.jpeg", "der-klassiker-detail-2.jpeg"]
+    sections: ["Overview", "The edit", "The film"],
+    story: `
+      <div class="case-lead">
+        <h3>A build-up to kickoff</h3>
+        <div><p>For the Bundesliga’s 2023 campaign, Der Klassiker brought Borussia Dortmund and Bayern Munich face to face. The film needed to make the fixture feel like an event before the first whistle.</p>
+        <p>I edited the film and created motion graphics to build pace, connect moments, and keep the rivalry at the center.</p></div>
+      </div>
+      <dl class="team">
+        <div><dt>Video Editing / Motion</dt><dd>Lucas Klepa</dd></div>
+        <div><dt>Creative Direction</dt><dd>Gabriel Mesquita</dd></div>
+        <div><dt>Art Direction</dt><dd>Felipe Martins</dd></div>
+        <div><dt>Screenwriting</dt><dd>Nick Müller-Hohenstein</dd></div>
+        <div><dt>Account Management</dt><dd>Joris Schwitalla</dd></div>
+        <div><dt>Agency</dt><dd>M&amp;C Saatchi Sport &amp; Entertainment</dd></div>
+        <div><dt>Client</dt><dd>Bundesliga / DFL</dd></div>
+      </dl>
+      <section class="chapter">
+        <div class="spread">
+          <h3>Build the tension</h3>
+          <p>The edit gives each moment room to land, then tightens the rhythm as kickoff gets closer. Motion links the cuts and adds energy without distracting from the match-up.</p>
+        </div>
+        <div class="pair">
+          <img src="assets/der-klassiker-detail-1.jpeg" width="854" height="480" loading="lazy" alt="Frame from the 2023 Der Klassiker campaign film">
+          <img src="assets/der-klassiker-detail-2.jpeg" width="854" height="480" loading="lazy" alt="Frame from the 2023 Der Klassiker campaign film">
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="spread">
+          <h3>The film</h3>
+          <p>Watch the finished Bundesliga campaign film.</p>
+        </div>
+        <figure class="launch-film">
+          <iframe class="detail-image" width="1600" height="900" loading="lazy" title="Der Klassiker — Bundesliga 2023 campaign film" src="https://www.youtube-nocookie.com/embed/CakL7Pp6w-U?rel=0&amp;playsinline=1" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          <figcaption><span>Der Klassiker — Bundesliga 2023</span><a href="https://www.youtube.com/watch?v=CakL7Pp6w-U" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+        </figure>
+      </section>`
   },
   {
     slug: "next-level-medical", title: "Next Level Medical", year: "2022", cover: "next-level-medical.jpeg",
