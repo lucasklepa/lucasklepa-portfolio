@@ -123,10 +123,13 @@ const featuredProjects = [
             </div>
           </div>
           <div class="icon-board">
-            <h4 id="wm-icon-title">WizeMice icons</h4>
+            <div class="icon-board-head">
+              <h4 id="wm-icon-title">WizeMice icons</h4>
+              <span class="icon-count" aria-label="12 icons">12<small>icons</small></span>
+            </div>
             <ul class="fx-icons" aria-labelledby="wm-icon-title">
-              ${["Amplifier", "Cabinet", "Compression", "Delay", "Distortion", "Equalizer", "Filter", "Modulation", "Pitch", "Reverb", "Virtual instrument", "Volume"].map(label =>
-                `<li><img width="112" height="112" loading="lazy" alt="" src="assets/fx-${label.toLowerCase().replace(" ", "-")}.webp">${label}</li>`).join("")}
+              ${["Amplifier", "Cabinet", "Compression", "Delay", "Distortion", "Equalizer", "Filter", "Modulation", "Pitch", "Reverb", "Virtual instrument", "Volume"].map((label,index) =>
+                `<li><span class="icon-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span><img width="112" height="112" loading="lazy" alt="" src="assets/fx-${label.toLowerCase().replace(" ", "-")}.webp"><span class="icon-name">${label}</span></li>`).join("")}
             </ul>
             <figure class="tone-icons">
               <div>${Array.from({ length: 7 }, (_, i) => `<img width="56" height="56" loading="lazy" alt="" src="assets/tone-${i}.webp">`).join("")}</div>

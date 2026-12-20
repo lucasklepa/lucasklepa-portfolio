@@ -302,7 +302,7 @@ dialog::backdrop { background: #171717; }
 }
 .brand-board { container-type: inline-size; gap: 30px; border-right: 1px solid #424242; }
 .brand-board .brand-logo { width: 74%; aspect-ratio: 674/105; margin: 4% auto; }
-.brand-palette { display: block; width: 100%; height: auto; }
+.brand-palette { display: block; width: 100%; max-width: 460px; height: auto; margin-inline: auto; }
 .brand-type { display: grid; gap: clamp(18px,3cqw,28px); padding: 5% 0 0; border-top: 1px solid #424242; }
 .brand-type-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .brand-type-head strong { color: #f4f4f4; font: 700 clamp(42px,9cqw,78px)/.88 Barlow,sans-serif; letter-spacing: -.055em; }
@@ -314,8 +314,16 @@ dialog::backdrop { background: #171717; }
 .brand-weight-grid .weight-regular { font-weight: 400; }
 .brand-weight-grid .weight-medium { font-weight: 500; }
 .brand-weight-grid .weight-extralight { font-weight: 200; }
-.identity .icon-board { justify-content: center; }
-.identity .fx-icons li img { width: clamp(52px,4.7vw,72px); }
+.identity .icon-board { justify-content: center; gap: 0; }
+.icon-board-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #424242; }
+.icon-board h4 { margin: 0; text-align: left; font: 500 clamp(20px,2vw,28px)/1.1 Barlow,sans-serif; }
+.icon-count { display: flex; align-items: baseline; gap: 6px; color: #f4f4f4; font: 700 clamp(24px,3vw,38px)/.9 Barlow,sans-serif; }
+.icon-count small { color: #888; font: 400 12px/1 Barlow,sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+.identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 16px; text-align: left; }
+.identity .fx-icons li { display: grid; grid-template-columns: 2ch 42px minmax(0,1fr); align-items: center; gap: 8px; border-bottom: 1px solid #323232; padding: 10px 0; text-align: left; }
+.icon-index { color: #777; font-size: 10px; font-variant-numeric: tabular-nums; }
+.identity .fx-icons li img { width: 42px; margin: 0; }
+.icon-name { font-size: clamp(12px,1vw,15px); line-height: 1.15; }
 @media(max-width: 1080px) {
   .case-study .identity { grid-template-columns: 1fr; }
   .brand-board, .identity .icon-board { max-width: 690px; margin: auto; }
@@ -329,8 +337,11 @@ dialog::backdrop { background: #171717; }
   .brand-type-sample { font-size: clamp(48px,14cqw,70px); }
   .brand-weight-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
   .brand-weight-grid > span { font-size: clamp(12px,4cqw,16px); }
-  .identity .fx-icons { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 4px; }
-  .identity .fx-icons li img { width: 46px; }
+  .identity .fx-icons { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 12px; }
+  .identity .fx-icons li { grid-template-columns: 2ch 36px minmax(0,1fr); gap: 6px; padding: 9px 0; }
+  .identity .fx-icons li img { width: 36px; }
+  .icon-board-head { margin-bottom: 12px; }
+  .icon-count { font-size: 26px; }
 }
 
 @media (max-width: 560px) {
