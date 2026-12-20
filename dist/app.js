@@ -39,13 +39,13 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>Support the whole practice</h3>
-          <p>Technical learning and practice growth sit side by side. That gives the platform room to support the decisions around a procedure as well as the work of building a sustainable clinic.</p>
+          <h3>Learn surgery. Grow your practice.</h3>
+          <p>The platform brings together surgical technique and the business skills needed to run a practice. Courses are available on demand, with discussion and study materials alongside each lesson.</p>
         </div>
         <dl class="results nlm-results">
-          <div><dt>Weekly learning tracks: technique and business</dt><dd>2</dd></div>
-          <div><dt>Course moments: watch, discuss, revisit</dt><dd>3</dd></div>
-          <div><dt>Designed for learning on demand</dt><dd>Anytime</dd></div>
+          <div><dt>Weekly learning tracks</dt><dd>2</dd></div>
+          <div><dt>Lesson tools: video, discussion, materials</dt><dd>3</dd></div>
+          <div><dt>Watch and revisit lessons</dt><dd>Anytime</dd></div>
         </dl>
       </section>`
   },
