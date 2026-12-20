@@ -38,13 +38,10 @@ const featuredProjects = [
         <img src="assets/next-level-medical-detail-1.png" width="1200" height="663" loading="lazy" alt="Course interface connecting lesson playback, modular learning, study materials, and peer discussion">
       </section>
       <section class="chapter">
-        <div class="spread">
-          <h3>Six months after launch</h3>
-          <p>The platform had:</p>
-        </div>
-        <dl class="results">
-          <div><dt>Sign-ups</dt><dd>1,500+</dd></div>
-          <div><dt>Courses sold</dt><dd>500+</dd></div>
+        <h3 class="nlm-results-heading">Six months after launch</h3>
+        <dl class="results nlm-results">
+          <div><dt>Sign-ups</dt><dd>1,000+</dd></div>
+          <div><dt>Courses sold</dt><dd>300+</dd></div>
           <div><dt>Full courses</dt><dd>20+</dd></div>
         </dl>
       </section>`
