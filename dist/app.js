@@ -1,13 +1,13 @@
 const featuredProjects = [
   {
-    slug: "der-klassiker", title: "Der Klassiker", cover: "der-klassiker.jpeg",
+    slug: "der-klassiker", title: "Der Klassiker", year: "2023", cover: "der-klassiker.jpeg",
     category: "Motion / Film",
     description: "An advertising film for the 2023 German football derby between Borussia Dortmund and Bayern Munich, created for the Bundesliga.",
     credits: "Video editing / Motion — Lucas Klepa\nCreative direction — Gabriel Mesquita\nArt direction — Felipe Martins\nAgency — M&C Saatchi Sport & Entertainment\nClient — Bundesliga / DFL",
     gallery: ["der-klassiker-detail-1.jpeg", "der-klassiker-detail-2.jpeg"]
   },
   {
-    slug: "next-level-medical", title: "Next Level Medical", cover: "next-level-medical.jpeg",
+    slug: "next-level-medical", title: "Next Level Medical", year: "2022", cover: "next-level-medical.jpeg",
     category: "Product / UI & UX",
     sections: ["Overview", "Journey", "Course experience", "Practice growth"],
     story: `
@@ -50,7 +50,7 @@ const featuredProjects = [
       </section>`
   },
   {
-    slug: "comunidade-led", title: "Comunidade LED", cover: "comunidade-led.jpeg",
+    slug: "comunidade-led", title: "Comunidade LED", year: "2022", cover: "comunidade-led.jpeg",
     category: "Product / UI & UX",
     sections: ["Overview", "Projects", "Profiles", "Timeline", "Forum", "Events"],
     story: `
@@ -121,7 +121,7 @@ const featuredProjects = [
       </section>`
   },
   {
-    slug: "wizecore", title: "WizeCore", cover: "wm-thumb.webp",
+    slug: "wizecore", title: "WizeCore", year: "2024–2026", cover: "wm-thumb.webp",
     category: "Creative direction / Product design",
     sections: ["Overview", "Identity", "R&D", "Interface", "WizeHost", "Launch"],
     summary: "A standalone pedal that brings desktop audio plug-ins to the stage, without the computer.",
@@ -445,7 +445,7 @@ function renderRoute() {
   content.classList.toggle("case-study", Boolean(project.story));
   content.classList.toggle("led", project.slug === "comunidade-led");
   content.innerHTML = `
-    <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.category}</span></div>
+    <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.year} · ${project.category}</span></div>
     ${project.slug === "wizecore"
       ? `<video class="detail-image" width="1280" height="720" aria-label="WizeCore pedal in action" controls muted playsinline loop preload="auto" poster="assets/${project.cover}" data-src="assets/wm-hero-v2.mp4" data-mobile="assets/wm-hero-mobile-v2.mp4"></video>`
       : `<img class="detail-image" fetchpriority="high" src="assets/${project.cover}" alt="${project.title} project cover">`}
