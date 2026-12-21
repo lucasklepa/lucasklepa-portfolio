@@ -29,9 +29,14 @@ const featuredProjects = [
       </section>
       <section class="chapter">
         <div class="spread">
-          <h3>The film</h3>
-          <p>The campaign ran on major German TV channels and social media, and was broadcast in 20+ other countries.</p>
+          <h3>Campaign reach</h3>
+          <p>The film ran on major German TV channels and social media, and was broadcast in 20+ other countries.</p>
         </div>
+        <dl class="results nlm-results">
+          <div><dt>Broadcast countries</dt><dd>20+</dd></div>
+          <div><dt>Social video views (est.)</dt><dd>1M+</dd></div>
+          <div><dt>Total campaign reach (est.)</dt><dd>5M+</dd></div>
+        </dl>
         <figure class="launch-film">
           <iframe class="detail-image" width="1600" height="900" loading="lazy" title="Der Klassiker — Bundesliga 2023 campaign film" src="https://www.youtube-nocookie.com/embed/CakL7Pp6w-U?rel=0&amp;playsinline=1" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
           <figcaption><span>Der Klassiker — Bundesliga 2023</span><a href="https://www.youtube.com/watch?v=CakL7Pp6w-U" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
