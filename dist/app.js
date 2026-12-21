@@ -30,7 +30,7 @@ const featuredProjects = [
       <section class="chapter">
         <div class="spread">
           <h3>The film</h3>
-          <p>Watch the finished Bundesliga campaign film.</p>
+          <p>The campaign ran on major German TV channels and social media. Translated versions were broadcast in more than 20 countries.</p>
         </div>
         <figure class="launch-film">
           <iframe class="detail-image" width="1600" height="900" loading="lazy" title="Der Klassiker — Bundesliga 2023 campaign film" src="https://www.youtube-nocookie.com/embed/CakL7Pp6w-U?rel=0&amp;playsinline=1" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
