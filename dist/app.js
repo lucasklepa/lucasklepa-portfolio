@@ -479,7 +479,7 @@ function renderRoute() {
   content.classList.toggle("case-study", Boolean(project.story));
   content.classList.toggle("led", project.slug === "comunidade-led");
   content.innerHTML = `
-    <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.year} · ${project.category}</span></div>
+    <div class="detail-heading"><h2 id="project-title">${project.title}</h2><span>${project.year} | ${project.category}</span></div>
     ${project.slug === "wizecore"
       ? `<video class="detail-image" width="1280" height="720" aria-label="WizeCore pedal in action" controls muted playsinline loop preload="auto" poster="assets/${project.cover}" data-src="assets/wm-hero-v2.mp4" data-mobile="assets/wm-hero-mobile-v2.mp4"></video>`
       : `<img class="detail-image" fetchpriority="high" src="assets/${project.cover}" alt="${project.title} project cover">`}
@@ -497,7 +497,7 @@ function renderRoute() {
   dialog.scrollTop = 0;
   highlightChapter();
   content.querySelectorAll("video[data-src]").forEach(watchAutoplayVideo);
-  document.title = project.title + " — Lucas Klepa";
+  document.title = project.title + " | Lucas Klepa";
 }
 
 function closeProject() {
