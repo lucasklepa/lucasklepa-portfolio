@@ -1,0 +1,31 @@
+<svg width="563" height="347" viewBox="0 0 563 347" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="334.032" y="95.3398" width="63.298" height="161.484" fill="#FAD461" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="251.646" y="95.3398" width="63.298" height="161.484" fill="#20E9B5" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="169.259" y="95.3398" width="64.2134" height="161.484" fill="#31D0F3" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="86.8738" y="95.3398" width="64.2134" height="161.484" fill="#F96FE9" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="0.85426" y="95.3398" width="64.2134" height="161.484" fill="#AB7BFF" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="498.805" y="95.3398" width="63.298" height="161.484" fill="#FA494C" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="416.419" y="95.3398" width="63.298" height="161.484" fill="#F57A3E" stroke-width="0.780114" stroke="#121212"/>
+  <rect width="562.328" height="76.5135" fill="url(#spectrum-soft)"/>
+  <rect width="562.328" height="76.5135" fill="url(#spectrum-vivid)"/>
+  <rect x="0.460925" y="0.460925" width="561.406" height="75.5916" stroke-width="0.921849" stroke="#121212"/>
+  <rect x="473.827" y="273.215" width="88.136" height="72.5364" fill="#F4F4F4" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="0.854657" y="273.22" width="88.9308" height="72.5364" fill="#121212" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="119.098" y="273.22" width="88.9308" height="72.5364" fill="#1B1B1B" stroke-width="0.780114" stroke="#282828"/>
+  <rect x="355.584" y="273.215" width="88.9308" height="72.5364" fill="#DFDFDF" stroke-width="0.780114" stroke="#121212"/>
+  <rect x="237.341" y="273.205" width="88.9308" height="72.5364" fill="#4D4D4D" stroke-width="0.780114" stroke="#121212"/>
+  <defs>
+    <linearGradient id="spectrum-soft" x1="0" y1="38.2567" x2="562.328" y2="38.2566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F33D54"/>
+      <stop offset="0.326923" stop-color="#FFEAAA"/>
+      <stop offset="0.668269" stop-color="#B8FFED"/>
+      <stop offset="1" stop-color="#C1F4FF"/>
+    </linearGradient>
+    <linearGradient id="spectrum-vivid" x1="0" y1="38.2567" x2="562.328" y2="38.2566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FA494C"/>
+      <stop offset="0.326923" stop-color="#FFE38E"/>
+      <stop offset="0.668269" stop-color="#5ED5EF"/>
+      <stop offset="1" stop-color="#7EE8CC"/>
+    </linearGradient>
+  </defs>
+</svg>
